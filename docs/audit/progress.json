@@ -8847,11 +8847,11 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "centr-pai-pescara-146-2026",
-      "centr-pai-spoltore-147-2026",
-      "centr-pai-tronto-140-2026"
+      "centr-pai-vigna-corte-123-2026",
+      "codstrada285",
+      "dist-alpi"
     ],
-    "requests": 3,
+    "requests": 8,
     "tasks": {
       "sar-pai-frane-42-2026": {
         "task_version": "3141b41c28ccd674995b0afeb1ff9e567ea772033f1cd4d621e62ae144cae225",
@@ -9028,6 +9028,10 @@
       "centr-pai-tronto-140-2026": {
         "task_version": "d1a19aa89b1514c456e87378f76f7501e056574795b2f7bd20a1b89cb755b6c8",
         "prepared_at": "2026-11-26T15:43:25.137689+00:00"
+      },
+      "centr-pai-vigna-corte-123-2026": {
+        "task_version": "e73296e3f58eb528370465f00ed823bd62814660455993e2d3e2bea5b1cf0c45",
+        "prepared_at": "2026-11-30T17:23:10.750714+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9715,6 +9719,75 @@
         "sha256": "ba2bace379d260229bed35d3c8210c37b44def25b102d5f3eab0dd905302835d",
         "variation": "same",
         "comparison_scope": "complete_bytes"
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/1992/05/18/114/so/74/sg/pdf": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1992/05/18/114/so/74/sg/pdf",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/1992/05/18/114/so/74/sg/pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "451933fda0d6bcb91256a74f75db6a9ae88368e22b736234717e235077fcfed0",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=20&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=20&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=14&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=14&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
       },
       "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1765": {
         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1765",
@@ -10566,6 +10639,45 @@
       "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1146564&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_170734403182658867151742648249991.EDX.N7P&DB_NAME=n1202633&ContestoChk=DE&P7M=S": {
         "url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1146564&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_170734403182658867151742648249991.EDX.N7P&DB_NAME=n1202633&ContestoChk=DE&P7M=S",
         "checked_at": "2026-11-12T13:57:55.537529+00:00",
+        "technical_state": "blocked",
+        "error": "URL non autorizzato",
+        "semantic_verification": "not_performed_by_access_check"
+      },
+      "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3210&StwEvent=101": {
+        "url": "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3210&StwEvent=101",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "technical_state": "blocked",
+        "error": "URL non autorizzato",
+        "semantic_verification": "not_performed_by_access_check"
+      },
+      "https://www.aubac.it/news/notizie/rischio-idrogeologico-proposta-di-aggiornamento-pai-nel-comune-di-san-felice-circeo": {
+        "url": "https://www.aubac.it/news/notizie/rischio-idrogeologico-proposta-di-aggiornamento-pai-nel-comune-di-san-felice-circeo",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.aubac.it/news/notizie/rischio-idrogeologico-proposta-di-aggiornamento-pai-nel-comune-di-san-felice-circeo",
+        "content_type": "text/html; charset=utf-8",
+        "etag": "\"16soxqpm2uw4vcx\"",
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 227428,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Rischio idrogeologico: proposta di aggiornamento PAI nel Comune di San Felice Circeo",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "36c1846617b7a11c3137675a364afbe0929e92ad779e6995b11f6ca7905b79c8",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:46:13.505561+00:00",
+          "sha256": "8eb1c22282f311d66fff42c17e7ef903234d9a494d19832063b5d6fbb7516d1a"
+        }
+      },
+      "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1247209&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_516680749377781367150821753836836.EDX.N7P&DB_NAME=n1202633&ContestoChk=DE&P7M=S": {
+        "url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1247209&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_516680749377781367150821753836836.EDX.N7P&DB_NAME=n1202633&ContestoChk=DE&P7M=S",
+        "checked_at": "2026-11-30T17:23:10.750714+00:00",
         "technical_state": "blocked",
         "error": "URL non autorizzato",
         "semantic_verification": "not_performed_by_access_check"
@@ -12483,7 +12595,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12627,7 +12739,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12693,7 +12805,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12759,7 +12871,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12792,7 +12904,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2025 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12825,7 +12937,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12891,7 +13003,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -12935,7 +13047,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -12946,7 +13058,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -12957,7 +13069,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -13001,7 +13113,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13012,7 +13124,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13023,7 +13135,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -13058,7 +13170,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13069,7 +13181,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13080,7 +13192,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-23T16:26:13.474786+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           },
           {
@@ -13140,36 +13252,36 @@
           },
           {
             "url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1247209&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_516680749377781367150821753836836.EDX.N7P&DB_NAME=n1202633&ContestoChk=DE&P7M=S",
-            "available": true,
+            "available": false,
             "expected_pdf": true,
-            "detected_signature": "pdf",
+            "detected_signature": null,
             "identity_candidate": null,
-            "body_complete": true,
-            "checked_at": "2026-10-09T13:46:13.681101+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "body_complete": false,
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "blocked"
           },
           {
             "url": "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3210&StwEvent=101",
-            "available": true,
+            "available": false,
             "expected_pdf": false,
-            "detected_signature": "html",
+            "detected_signature": null,
             "identity_candidate": null,
-            "body_complete": true,
-            "checked_at": "2026-10-09T13:46:13.300890+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "body_complete": false,
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "blocked"
           },
           {
             "url": "https://www.aubac.it/news/notizie/rischio-idrogeologico-proposta-di-aggiornamento-pai-nel-comune-di-san-felice-circeo",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Rischio idrogeologico: proposta di aggiornamento PAI nel Comune di San Felice Circeo",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:46:13.505561+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -13206,9 +13318,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.283033+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=14&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13217,9 +13329,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.479797+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13228,9 +13340,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.617815+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13239,9 +13351,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.641668+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13250,9 +13362,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.495590+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=20&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13261,9 +13373,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.391315+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
@@ -13272,9 +13384,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.447502+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18",

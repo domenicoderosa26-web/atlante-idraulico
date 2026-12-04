@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "centr-pai-vigna-corte-123-2026",
       "codstrada285",
-      "dist-alpi"
+      "dist-alpi",
+      "dist-centr"
     ],
     "requests": 8,
     "tasks": {
@@ -9032,6 +9032,10 @@
       "centr-pai-vigna-corte-123-2026": {
         "task_version": "e73296e3f58eb528370465f00ed823bd62814660455993e2d3e2bea5b1cf0c45",
         "prepared_at": "2026-11-30T17:23:10.750714+00:00"
+      },
+      "codstrada285": {
+        "task_version": "4751b0a05ab522dc88abb940b1c163c866abd7438e21f83f435262cb66604860",
+        "prepared_at": "2026-12-04T06:18:33.984103+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9720,6 +9724,31 @@
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
+      "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18": {
+        "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 190327,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "bde6b05271af18d85d6b2796804bc9d71d2a14693c51092aa70afcc64b0a31e2",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:46:02.259540+00:00",
+          "sha256": "4c15b77ad6626770ed18cfafc749c945cccf8f3a315f7d50c670fb043f57587c"
+        }
+      },
       "https://www.gazzettaufficiale.it/eli/gu/1992/05/18/114/so/74/sg/pdf": {
         "url": "https://www.gazzettaufficiale.it/eli/gu/1992/05/18/114/so/74/sg/pdf",
         "checked_at": "2026-11-30T17:23:10.750714+00:00",
@@ -9741,9 +9770,34 @@
         "variation": "same",
         "comparison_scope": "prefix_only"
       },
+      "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18&tipoDettaglio=vigente": {
+        "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18&tipoDettaglio=vigente",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18&tipoDettaglio=vigente",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 190327,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "bde6b05271af18d85d6b2796804bc9d71d2a14693c51092aa70afcc64b0a31e2",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:46:02.391315+00:00",
+          "sha256": "4c15b77ad6626770ed18cfafc749c945cccf8f3a315f7d50c670fb043f57587c"
+        }
+      },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=20&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=20&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=25&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -9751,7 +9805,7 @@
       },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=5&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=26&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -9759,7 +9813,7 @@
       },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=14&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=14&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=27&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -9767,7 +9821,7 @@
       },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=2&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=28&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -9775,7 +9829,7 @@
       },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=32&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -9783,7 +9837,7 @@
       },
       "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&": {
         "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=16&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=092G0306&art.idArticolo=33&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-05-18&art.progressivo=0&",
-        "checked_at": "2026-11-30T17:23:10.750714+00:00",
+        "checked_at": "2026-12-04T06:18:33.984103+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
@@ -12327,7 +12381,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12562,7 +12616,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12629,7 +12683,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12706,7 +12760,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12772,7 +12826,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12838,7 +12892,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12970,7 +13024,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13036,7 +13090,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13102,7 +13156,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13203,7 +13257,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           },
           {
@@ -13214,7 +13268,7 @@
             "identity_candidate": "Rischio idraulico: approvato l’aggiornamento delle aree a rischio di esondazione del Fiume Tronto e dei suoi affluenti",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -13247,7 +13301,7 @@
             "identity_candidate": "Decreti segretariali di Pianificazione 2026 | AUBAC",
             "body_complete": true,
             "checked_at": "2026-11-26T15:43:25.137689+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13258,7 +13312,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-30T17:23:10.750714+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13269,7 +13323,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-30T17:23:10.750714+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "blocked"
           },
           {
@@ -13329,7 +13383,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13340,7 +13394,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13351,7 +13405,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13362,7 +13416,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13373,7 +13427,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13384,7 +13438,7 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-11-30T17:23:10.750714+00:00",
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
             "stale": false,
             "technical_state": "needs_attention"
           },
@@ -13393,22 +13447,22 @@
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:46:02.259540+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=092G0306&atto.dataPubblicazioneGazzetta=1992-05-18&tipoDettaglio=vigente",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:46:02.391315+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-04T06:18:33.984103+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },

@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T22:35:38Z",
+  "checked_at": "2026-12-05T15:42:39Z",
   "national": {
     "state": "completato",
-    "last_completed_at": "2026-12-04T07:50:46+01:00",
-    "expected_date": "2026-12-04",
+    "last_completed_at": "2026-12-05T16:41:12+01:00",
+    "expected_date": "2026-12-05",
     "deadline_local": "16:00 Europe/Rome",
-    "checkpoint_end": "2026-12-04T06:50:46Z",
+    "checkpoint_end": "2026-12-05T15:41:12Z",
     "checkpoint_consistent": true,
     "latest_run": {
-      "id": 47370817923,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/47370817923",
+      "id": 47537614127,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/47537614127",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-04T15:58:59Z",
-      "updated_at": "2026-12-04T15:59:16Z"
+      "created_at": "2026-12-05T15:41:03Z",
+      "updated_at": "2026-12-05T15:42:26Z"
     },
     "scope": {
       "monitored_ids": [
@@ -60,15 +60,15 @@
       {
         "name": "deploy",
         "status": "completed",
-        "conclusion": "skipped"
+        "conclusion": "success"
       },
       {
         "name": "finalize",
         "status": "completed",
-        "conclusion": "skipped"
+        "conclusion": "success"
       }
     ],
-    "api_step_executed": false
+    "api_step_executed": true
   },
   "territorial": {
     "state": "parziale",
@@ -654,5 +654,5 @@
     }
   ],
   "has_errors": true,
-  "repository_sha": "fb6e2408fa08bef1098e5e4c03725bb19b8d1fa0"
+  "repository_sha": "0717b0485a98e56057464c3dbc3300264dae5828"
 }

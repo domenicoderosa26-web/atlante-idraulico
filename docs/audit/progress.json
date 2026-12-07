@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "codstrada285",
       "dist-alpi",
-      "dist-centr"
+      "dist-centr",
+      "dist-merid"
     ],
     "requests": 8,
     "tasks": {
@@ -9036,6 +9036,10 @@
       "codstrada285": {
         "task_version": "4751b0a05ab522dc88abb940b1c163c866abd7438e21f83f435262cb66604860",
         "prepared_at": "2026-12-04T06:18:33.984103+00:00"
+      },
+      "dist-alpi": {
+        "task_version": "9f3db8de44c1d135f231fe791b71784798f5f3f8e3a83a004188ea250fd412d9",
+        "prepared_at": "2026-12-07T17:29:55.414431+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9419,33 +9423,138 @@
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
+      "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/": {
+        "url": "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 114724,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Piano Gestione Rischio Alluvioni - Autorità di bacino Distrettuale delle Alpi Orientali",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "5aa0261be18270d4a90dced88305e2e655609c8faf014d0c60d277c5aa843a36",
+        "variation": "unknown",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=359": {
+        "url": "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=359",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 404,
+        "error": "HTTP Error 404: ",
+        "technical_state": "needs_attention"
+      },
+      "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=380": {
+        "url": "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=380",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 404,
+        "error": "HTTP Error 404: ",
+        "technical_state": "needs_attention"
+      },
+      "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra": {
+        "url": "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra",
+        "content_type": "text/html; charset=utf-8",
+        "etag": "\"7uj0ae9x3g56rx\"",
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 242467,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Piano di gestione del rischio alluvioni (PGRA) | AUBAC",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "26063e8a33c3b9d31feb44f50ca44f9d5a592f1126619cf67475f3a65aeb00a1",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:46.797483+00:00",
+          "sha256": "77174d654342e7db3873730102bc580d8010ef9fe42cacdb981a3aa5dbcfbbc8"
+        }
+      },
       "https://aubac.it/pai-distrettuale-idraulico": {
         "url": "https://aubac.it/pai-distrettuale-idraulico",
-        "checked_at": "2026-11-16T13:57:48.971890+00:00",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
         "semantic_verification": "not_performed_by_access_check",
-        "error": "The read operation timed out",
-        "technical_state": "needs_attention"
+        "http_status": 200,
+        "final_url": "https://aubac.it/pai-distrettuale-idraulico",
+        "content_type": "text/html; charset=utf-8",
+        "etag": "\"3p956epd3d3ysg\"",
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 185141,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "PAI Distrettuale Idraulico | AUBAC",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "90a9b7d6cf70f1ae16f1b9f7e2543d7d0af123b80e7185e12b59a3daf1e71dba",
+        "variation": "unknown",
+        "comparison_scope": "complete_bytes"
       },
       "https://aubac.it/pai-distrettuale-frane": {
         "url": "https://aubac.it/pai-distrettuale-frane",
-        "checked_at": "2026-11-12T13:57:55.537529+00:00",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
         "semantic_verification": "not_performed_by_access_check",
         "http_status": 200,
         "final_url": "https://aubac.it/pai-distrettuale-frane",
         "content_type": "text/html; charset=utf-8",
-        "etag": "\"zbhaoeyaqa41pr\"",
+        "etag": "\"eoiw7fcoi3z1q\"",
         "last_modified": null,
         "body_complete": true,
-        "sample_bytes": 188932,
+        "sample_bytes": 185475,
         "content_signature": "html",
         "empty_response": false,
         "access_challenge": false,
         "identity_candidate": "PAI Distrettuale Frane | AUBAC",
         "identity_basis": "HTML title only",
         "technical_state": "available",
-        "sha256": "fa25e50d775ee0bfeb74dbce1c58ec2ee9cb507120cd8694aae3e3a26f0d38be",
-        "variation": "same",
-        "comparison_scope": "complete_bytes"
+        "sha256": "947fce380ccc9f3ed41e096b5c3ce113b45e27e68e1caf7d2374ea4903e14d95",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-11-12T13:57:55.537529+00:00",
+          "sha256": "fa25e50d775ee0bfeb74dbce1c58ec2ee9cb507120cd8694aae3e3a26f0d38be"
+        }
+      },
+      "https://aubac.it/news/notizie/ps5-la-cartografia-del-piano-il-tratto-metropolitano-del-tevere-e-online-sul-webgis-aubac": {
+        "url": "https://aubac.it/news/notizie/ps5-la-cartografia-del-piano-il-tratto-metropolitano-del-tevere-e-online-sul-webgis-aubac",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://aubac.it/news/notizie/ps5-la-cartografia-del-piano-il-tratto-metropolitano-del-tevere-e-online-sul-webgis-aubac",
+        "content_type": "text/html; charset=utf-8",
+        "etag": "\"12z8v57kqt54l87\"",
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 214269,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "P.S.5: la cartografia del Piano per il tratto metropolitano del Tevere è online sul WebGIS AUBAC",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "341b4c61987fd0a58e942bb11202f8003fdac5713a1395c24ab7eb5720b5c4b3",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:47.245269+00:00",
+          "sha256": "5776e58482ace985c3a80fdac64ee0af97e9b30c3e60836d599bb163e4b3b36c"
+        }
       },
       "https://www.gazzettaufficiale.it/eli/id/2017/12/16/17R00266/s3": {
         "url": "https://www.gazzettaufficiale.it/eli/id/2017/12/16/17R00266/s3",
@@ -10749,6 +10858,27 @@
         "semantic_verification": "not_performed_by_access_check",
         "error": "<urlopen error timed out>",
         "technical_state": "needs_attention"
+      },
+      "https://ambiente.regione.emilia-romagna.it/it/suolo-bacino/sezioni/piano-di-gestione-del-rischio-alluvioni/piano-gestione-rischio-alluvioni-2021/consultazione-pubblica/dpcm-1-12-2022_approvazpgra-ac.pdf/@@download/file": {
+        "url": "https://ambiente.regione.emilia-romagna.it/it/suolo-bacino/sezioni/piano-di-gestione-del-rischio-alluvioni/piano-gestione-rischio-alluvioni-2021/consultazione-pubblica/dpcm-1-12-2022_approvazpgra-ac.pdf/@@download/file",
+        "checked_at": "2026-12-07T17:29:55.414431+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://ambiente.regione.emilia-romagna.it/it/suolo-bacino/sezioni/piano-di-gestione-del-rischio-alluvioni/piano-gestione-rischio-alluvioni-2021/consultazione-pubblica/dpcm-1-12-2022_approvazpgra-ac.pdf/@@download/file",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Tue, 21 Feb 2023 14:57:55 GMT",
+        "body_complete": true,
+        "sample_bytes": 1521590,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "a3c5030ec576d49fcc65392b539b3216302ee20d88e8b92a8dfd7af4fac2ad19",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
       },
       "https://raccoltanormativa.consiglio.regione.toscana.it/class/download_doc.php?ext=pdf&id=0deb3a65-8cc8-11f0-b084-005056959b60": {
         "url": "https://raccoltanormativa.consiglio.regione.toscana.it/class/download_doc.php?ext=pdf&id=0deb3a65-8cc8-11f0-b084-005056959b60",
@@ -12447,8 +12577,8 @@
             "detected_signature": "html",
             "identity_candidate": "PAI Distrettuale Frane | AUBAC",
             "body_complete": true,
-            "checked_at": "2026-11-12T13:57:55.537529+00:00",
-            "stale": true,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
             "technical_state": "available"
           },
           {
@@ -12521,14 +12651,14 @@
         "documents": [
           {
             "url": "https://aubac.it/pai-distrettuale-idraulico",
-            "available": false,
+            "available": true,
             "expected_pdf": false,
-            "detected_signature": null,
-            "identity_candidate": null,
-            "body_complete": false,
-            "checked_at": "2026-11-16T13:57:48.971890+00:00",
-            "stale": true,
-            "technical_state": "needs_attention"
+            "detected_signature": "html",
+            "identity_candidate": "PAI Distrettuale Idraulico | AUBAC",
+            "body_complete": true,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://cms.aubac.it/sites/default/files/2026-06/AVVISO%20-%20PAI%20idraulico%20adozione%20definitiva_signed.pdf",
@@ -13334,7 +13464,7 @@
             "identity_candidate": "Rischio idrogeologico: proposta di aggiornamento PAI nel Comune di San Felice Circeo",
             "body_complete": true,
             "checked_at": "2026-11-30T17:23:10.750714+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -13373,7 +13503,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-11-30T17:23:10.750714+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           },
           {
@@ -13384,7 +13514,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13395,7 +13525,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13406,7 +13536,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13417,7 +13547,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13428,7 +13558,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13439,7 +13569,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13487,36 +13617,36 @@
         "documents": [
           {
             "url": "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/",
-            "available": false,
+            "available": true,
             "expected_pdf": false,
-            "detected_signature": null,
-            "identity_candidate": null,
-            "body_complete": false,
-            "checked_at": "2026-10-09T13:45:45.741278+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "detected_signature": "html",
+            "identity_candidate": "Piano Gestione Rischio Alluvioni - Autorità di bacino Distrettuale delle Alpi Orientali",
+            "body_complete": true,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=359",
-            "available": true,
+            "available": false,
             "expected_pdf": true,
-            "detected_signature": "pdf",
+            "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:45:45.918158+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://sigma.distrettoalpiorientali.it/sigma/documentDownload/downloadDocumentById?documentId=380",
-            "available": true,
+            "available": false,
             "expected_pdf": true,
-            "detected_signature": "pdf",
+            "detected_signature": null,
             "identity_candidate": null,
-            "body_complete": true,
-            "checked_at": "2026-10-09T13:45:45.951103+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "body_complete": false,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           }
         ]
       },
@@ -13550,20 +13680,20 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-10T10:30:51.854176+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://aubac.it/news/notizie/ps5-la-cartografia-del-piano-il-tratto-metropolitano-del-tevere-e-online-sul-webgis-aubac",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "P.S.5: la cartografia del Piano per il tratto metropolitano del Tevere è online sul WebGIS AUBAC",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:47.245269+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://aubac.it/pai-distrettuale-frane",
@@ -13572,31 +13702,31 @@
             "detected_signature": "html",
             "identity_candidate": "PAI Distrettuale Frane | AUBAC",
             "body_complete": true,
-            "checked_at": "2026-11-12T13:57:55.537529+00:00",
-            "stale": true,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
             "technical_state": "available"
           },
           {
             "url": "https://aubac.it/pai-distrettuale-idraulico",
-            "available": false,
+            "available": true,
             "expected_pdf": false,
-            "detected_signature": null,
-            "identity_candidate": null,
-            "body_complete": false,
-            "checked_at": "2026-11-16T13:57:48.971890+00:00",
-            "stale": true,
-            "technical_state": "needs_attention"
+            "detected_signature": "html",
+            "identity_candidate": "PAI Distrettuale Idraulico | AUBAC",
+            "body_complete": true,
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Piano di gestione del rischio alluvioni (PGRA) | AUBAC",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:46.797483+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-07T17:29:55.414431+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://cms.aubac.it/sites/default/files/2026-06/PAI%20IDRAULICO%20-%20NTA%20-%20CIP%2026.05.2026%20-TESTO%20DEFINITIVO%20ADOTTATO.pdf",

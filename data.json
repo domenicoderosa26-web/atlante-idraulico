@@ -17870,14 +17870,30 @@
         "finished_at": "2026-12-09T10:09:46+01:00",
         "outcome": "parziale",
         "publication": {
-          "outcome": "in_attesa",
+        "outcome": "pubblicato",
           "last_valid_result": "published_github_pages",
           "publication_history": [
             {
               "outcome": "in_attesa",
               "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
             }
-          ]
+        ],
+        "commit_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+        "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+        "verified_at": "2026-12-09T10:15:49+01:00",
+        "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
+        "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48268618694",
+        "verification": {
+          "outcome": "success",
+          "deployed_head_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+          "data": {
+            "updatedAt": "2026-12-09",
+            "records": 140,
+            "run_id": "local-territorial-20261209-100308",
+            "outcome": "parziale"
+          },
+          "site_loading": "Edizione 09/12/2026 caricata con 140 schede (52 atti e riferimenti tecnici, 88 piani, raccolte e procedure) e 14 argomenti canonici ordinati A–Z. Le quattro nuove schede sono visibili. Il data.json pubblico coincide byte per byte con il blob del commit atteso e il deployment Pages 48268618694 è riuscito. Il commit concorrente di supervisione 5a04cc0 non ha modificato data.json."
+        }
         }
       }
     },

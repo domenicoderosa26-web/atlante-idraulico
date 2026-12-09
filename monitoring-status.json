@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T01:20:17Z",
+  "checked_at": "2026-12-09T09:14:23Z",
   "national": {
     "state": "in_attesa",
     "last_completed_at": "2026-12-08T19:34:14+01:00",
@@ -72,74 +72,62 @@
   },
   "territorial": {
     "state": "parziale",
-    "date": "2026-10-31",
+    "date": "2026-12-09",
     "evidence": "data.json:runs[0]",
-    "summary": "Censiti i D.S.G. Sicilia 856 e 857 del 29 settembre 2026: approvano rispettivamente l’aggiornamento PAI idraulico di Gela e quello geomorfologico di Cefalù, ma la decorrenza resta da verificare sulla G.U.R.S. La raccolta Sicilia 2026 espone complessivamente 18 aggiornamenti: i restanti 16 sono mantenuti come coda documentale e non pubblicati senza lettura dei singoli atti. Nelle altre fonti lette non è emerso un ulteriore atto pubblicabile; la raccolta Sardegna continua a restituire zero risultati e non consente conclusioni.",
+    "summary": "Censiti il D.S. AUBAC 212/2026 per Paglia, Chiani e affluenti, lo studio idraulico Sardegna 219/2026 sul Torrente Leni, la modifica PZP valanghe di Racines 1033/2026 e il quadro coordinato delle sei modifiche PAI idrauliche pugliesi 909–914/2026. Due ulteriori modifiche PZP di Bolzano restano candidate perché l’oggetto non consente di distinguere la componente idraulica da quella gravitativa. Il ciclo non è esaustivo.",
     "sources_checked": [
-      "sic-pai-gela-856-2026",
-      "sic-pai-cefalu-857-2026",
-      "bz23",
-      "dist-centr",
+      "centr-pai-paglia-chiani-212-2026",
+      "sar-serramanna-leni-219-2026",
+      "bz-racines-pzp-1033-2026",
+      "merid-pai-puglia-909-914-2026",
       "dist-po",
       "dist-sett",
       "dist-merid",
       "dist-sard",
-      "dist-sici"
+      "dist-sici",
+      "bz23"
     ],
     "source_urls": [
-      "https://api.integrations.services.siag.it/delibere/v1/delibere?rows=100&page=1&onlyLastSession=true&from=2021-01-01&orderBy=number%7Cdesc",
       "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+      "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
+      "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+      "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
+      "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
+      "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+      "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI",
+      "https://api.integrations.services.siag.it/delibere/v1/delibere?rows=100&page=1&onlyLastSession=true&from=2021-01-01&orderBy=number%7Cdesc",
+      "https://giunta-provinciale.provincia.bz.it/it/delibere",
+      "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+      "https://www.distrettoappenninomeridionale.it/modifiche-e-varianti-al-piano-assetto-idrogeologico/registro-pubblicazioni-ds-2026-Puglia/",
       "https://pai.adbpo.it/varianti-in-corso-2/",
       "https://geodataserver.appenninosettentrionale.it/arcgis/rest/services/Pericolosita_Alluvione/mappa_variante_pericolosita2026/MapServer/0",
-      "https://www.distrettoappenninomeridionale.it/modifiche-e-varianti-al-piano-assetto-idrogeologico/",
-      "https://www.distrettoappenninomeridionale.it/partecipazione-pubblica/",
-      "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/approvazione-varianti-pai/",
       "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-anno-2026",
-      "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/approvazione-aggiornamento-piano-stralcio-bacino-l-assetto-idrogeologico-pai-aspetti-idraulici-area-territoriale-bacini-idrografici-torrente",
-      "https://www.regione.sicilia.it/system/files/2026-10/DSG.n.856_Gela_idro_def%28firmato%29.pdf",
-      "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/approvazione-aggiornamento-pai-aspetti-geomorfologici-comune-cefalu-pa-ricadente-nei-bacini-idrografici-026-027-028-modifiche-dissesti-027-6cx-198",
-      "https://www.regione.sicilia.it/system/files/2026-10/D.S.G.%20n.%20857%20del%2029.09.2026_Cefal%C3%B9%28firmato%29.pdf"
+      "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/anno-2026-proposte-aggiornamento-pai-adottati-dsg"
     ],
     "territories": [
-      "Provincia autonoma di Bolzano: intera seduta del 30 ottobre 2026, delibere 923–884",
-      "Appennino Centrale: raccolta ufficiale dei decreti segretariali di pianificazione 2026",
-      "Distretto del Po: pagina delle varianti PAI in corso",
-      "Appennino Settentrionale: servizio cartografico ufficiale della variante PGRA 2026",
-      "Appennino Meridionale: pagina modifiche e varianti PAI e percorso di partecipazione PGA–PGRA",
-      "Sardegna: raccolta ufficiale delle determinazioni di approvazione delle varianti puntuali PAI",
-      "Sicilia: raccolta PAI 2026 e D.S.G. 856 e 857 del 29 settembre 2026"
+      "Appennino Centrale: raccolta ufficiale decreti di pianificazione, dettaglio D.S. 212/2026 e notizia istituzionale",
+      "Sardegna: determinazioni del Segretario generale, Determinazione 219/2026 e BURAS 62/2026",
+      "Provincia autonoma di Bolzano: sedute del 27 novembre e 4 dicembre 2026",
+      "Appennino Meridionale: quadro PAI idraulico UoM Puglia e Ofanto e registro pubblicazioni Puglia 2026",
+      "Distretto del Po: pagina varianti PAI in corso",
+      "Appennino Settentrionale: servizio ufficiale variante PGRA 2026",
+      "Sicilia: raccolte ufficiali PAI approvati e proposte adottate 2026"
     ],
     "errors": [
-      "Sardegna: la pagina ufficiale visualizza zero risultati, dato incoerente con la propria raccolta storica; la fonte non è considerata verificata e non se ne deduce l’assenza di nuovi atti.",
-      "Sicilia: non è stato acquisito il fascicolo G.U.R.S. dei D.S.G. 856 e 857; l’approvazione è verificata ma non si dichiara la data di efficacia.",
-      "Sicilia: il dettaglio del D.S.G. 855 su Trappeto e Partinico non è stato acquisito per timeout; con gli altri quindici atti 2026 non riesaminati integralmente resta nella coda documentale.",
-      "AUBAC: otto voci di aggiornamento definitivo restano segnaposto D.S. 000/2026 senza atto diretto o riferimenti reali ai bollettini e non sono pubblicate come schede."
+      "Bolzano: il download dei PDF delle D.G.P. 1032, 1033 e 1053 ha restituito 503/timeout; per la 1033 è pubblicato soltanto quanto attestato dall’oggetto ufficiale.",
+      "Bolzano: le D.G.P. 1032 e 1053 restano candidate non pubblicate perché l’oggetto non distingue la componente idraulica da frane/valanghe.",
+      "AUBAC: il PDF D.S. 212/2026 e le cartografie sono raggiungibili dal dettaglio ufficiale ma non sono stati estratti integralmente; i tre avvisi regionali non sono stati letti.",
+      "Appennino Meridionale: i D.S. 909–914/2026 e i relativi BURP non sono stati acquisiti; pubblicato solo il quadro coordinato attestato dalla pagina istituzionale."
     ],
     "publication": {
-      "outcome": "pubblicato",
+      "outcome": "in_attesa",
       "last_valid_result": "published_github_pages",
       "publication_history": [
         {
           "outcome": "in_attesa",
-          "note": "La ricevuta di questa esecuzione sarà aggiornata soltanto dopo il successo della validazione, del deployment Pages e del riscontro del run nel sito pubblico."
+          "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
         }
-      ],
-      "commit_sha": "d9cad5de91accbafddb82c6fcdabb454f730bcd1",
-      "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/d9cad5de91accbafddb82c6fcdabb454f730bcd1",
-      "verified_at": "2026-10-31T10:13:09+01:00",
-      "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
-      "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/41187684103",
-      "verification": {
-        "outcome": "success",
-        "deployed_head_sha": "d9cad5de91accbafddb82c6fcdabb454f730bcd1",
-        "data": {
-          "updatedAt": "2026-10-31",
-          "records": 136,
-          "run_id": "local-territorial-20261031-100240",
-          "outcome": "parziale"
-        },
-        "site_loading": "Edizione 31/10/2026 caricata con 136 schede (52 atti e riferimenti tecnici, 84 piani, raccolte e procedure) e 14 argomenti canonici ordinati A–Z. Le schede di Gela e Cefalù sono visibili. Il run è presente nel data.json pubblico con pubblicazione inizialmente in attesa; lunghezza e doppia impronta del contenuto pubblico coincidono con il commit atteso. Il deployment Pages 41187684103 è riuscito. Il commit concorrente di supervisione 555f4ee non ha modificato data.json."
-      }
+      ]
     },
     "external_execution_verified": false,
     "legacy_completion_marker": "2026-09-25",
@@ -151,7 +139,7 @@
       "severity": "warning",
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
-      "event_id": "34253f72b409109570fcdb96"
+      "event_id": "95bc45ebb36c6e2a5edf7391"
     }
   ],
   "events": [
@@ -644,8 +632,16 @@
       ],
       "event_id": "7499124a96fef3dee5e50c48",
       "recorded_at": "2026-11-10T15:02:16Z"
+    },
+    {
+      "code": "TERRITORIAL_PARZIALE",
+      "severity": "warning",
+      "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
+      "evidence": "data.json:runs[0]",
+      "event_id": "95bc45ebb36c6e2a5edf7391",
+      "recorded_at": "2026-12-09T09:14:23Z"
     }
   ],
   "has_errors": false,
-  "repository_sha": "228acac52d09b805d7804ca46ead1c85b79d0ccb"
+  "repository_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de"
 }

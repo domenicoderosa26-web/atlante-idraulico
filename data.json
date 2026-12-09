@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-09",
   "scope": "Catalogo selettivo con controllo mirato dei CAM e della disciplina delle acque di prima pioggia per tutte le regioni. La verifica locale e autorizzativa resta necessaria.",
   "automation": {
     "enabled": true,
@@ -11,6 +11,419 @@
     "lastPublicationStatus": "published_github_pages"
   },
   "records": [
+    {
+      "id": "centr-pai-paglia-chiani-212-2026",
+      "ref": "D.S. AUBAC 212/2026",
+      "title": "Aggiornamento PAI Tevere · Paglia, Chiani e affluenti",
+      "level": "Distrettuale",
+      "regions": [
+        "Toscana",
+        "Umbria",
+        "Lazio"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-11-10",
+      "url": "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+      "documents": [
+        {
+          "url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1359257&DOCORE_versione=1&FNSTR=YUYHOB_XFOZKCF_7821596375996767904481558306288.TPR.R7I&DB_NAME=n1202633&ContestoChk=DE&P7M=S",
+          "label": "Decreto segretariale 212/2026 · PDF ufficiale",
+          "format": "pdf",
+          "group": "Atto",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        },
+        {
+          "url": "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
+          "label": "Decreto segretariale 212/2026 · dettaglio atto",
+          "group": "Atto",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        },
+        {
+          "url": "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+          "label": "Raccolta ufficiale dei decreti di pianificazione 2026",
+          "group": "Raccolta",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        }
+      ],
+      "summary": "Aggiornamento delle fasce fluviali e delle zone a rischio di esondazione dei fiumi Paglia, Chiani e affluenti nel PAI Tevere, per il reticolo principale e secondario in comuni di Toscana, Umbria e Lazio.",
+      "focus": [
+        "Consultare le tavole aggiornate del reticolo principale 19, 20, 21, 31 e 32",
+        "Consultare le tavole aggiornate del reticolo secondario Pb102 e Pb20–Pb24",
+        "Verificare gli effetti territoriali dalle pubblicazioni nei bollettini regionali"
+      ],
+      "kind": "Variante PAI",
+      "status": "Aggiornamento definitivo approvato il 10 novembre 2026; avvisi pubblicati nei bollettini regionali tra il 12 e il 24 novembre 2026",
+      "source_kind": "Autorità di bacino distrettuale",
+      "note": "La notizia istituzionale qualifica l’aggiornamento come immediata variante. La raccolta AUBAC indica BURL n. 91 del 12/11/2026, BURT n. 46 del 18/11/2026 e BURU n. 59 del 24/11/2026; i tre avvisi non sono stati letti integralmente in questa esecuzione.",
+      "checked": "2026-12-09",
+      "relations": [
+        {
+          "type": "PAI distrettuale idraulico",
+          "id": "centr-pai-idraulico-67-2026"
+        },
+        {
+          "type": "Quadro distrettuale",
+          "id": "dist-centr"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "text": "Scheda creata dopo verifica del dettaglio ufficiale del D.S. 212/2026, della notizia AUBAC e della raccolta di pianificazione; cartografie e avvisi regionali restano da leggere integralmente."
+        }
+      ],
+      "document_url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1359257&DOCORE_versione=1&FNSTR=YUYHOB_XFOZKCF_7821596375996767904481558306288.TPR.R7I&DB_NAME=n1202633&ContestoChk=DE&P7M=S",
+      "document_label": "Decreto segretariale 212/2026 · PDF ufficiale",
+      "document_note": "Identità, oggetto, esecutività e allegati sono stati riscontrati nel dettaglio ufficiale; procedimento e contenuto sono stati letti nella notizia istituzionale. Il PDF e le cartografie non sono stati estratti integralmente.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+          "note": "La fonte istituzionale riguarda fasce fluviali e zone a rischio di esondazione nel PAI Tevere; non documenta una componente geomorfologica autonoma."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2026-12-09",
+        "scope": "Identità, oggetto, procedimento, approvazione e pubblicazioni regionali indicate; non lettura integrale di PDF, cartografie e avvisi regionali.",
+        "outcome": "partial",
+        "legal_state": "amended",
+        "source_urls": [
+          "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
+          "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+          "https://aubac.it/decreti-segretariali-di-pianificazione-2026"
+        ],
+        "claims": [
+          {
+            "aspect": "identity",
+            "source_url": "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
+            "locator": "Visione dettagli atto: tipo, anno, numero, oggetto, esecutività",
+            "finding": "Decreto del Segretario AUBAC n. 212/2026, esecutivo dal 10 novembre 2026, relativo all’aggiornamento PAI Tevere per Paglia, Chiani e affluenti."
+          },
+          {
+            "aspect": "approval",
+            "source_url": "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+            "locator": "Titolo e paragrafi iniziali della notizia del 10 novembre 2026",
+            "finding": "L’Autorità dichiara approvato l’aggiornamento definitivo ai sensi dell’art. 68, commi 4-bis e 4-ter, dopo la proposta 165/2026 e la consultazione senza osservazioni."
+          },
+          {
+            "aspect": "amendment",
+            "source_url": "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+            "locator": "Paragrafo conclusivo sul valore dell’aggiornamento",
+            "finding": "L’aggiornamento costituisce immediata variante del PAI Tevere e allinea le mappe e il quadro conoscitivo del nuovo PAI distrettuale idraulico."
+          },
+          {
+            "aspect": "effectiveness",
+            "source_url": "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+            "locator": "Voce D.S. 212/2026 e riferimenti ai bollettini",
+            "finding": "La raccolta ufficiale indica gli avvisi BURL 91 del 12 novembre, BURT 46 del 18 novembre e BURU 59 del 24 novembre 2026; i testi integrali non sono stati riesaminati."
+          }
+        ],
+        "limitations": [
+          "Il PDF del decreto, le tavole e i tre avvisi regionali non sono stati letti integralmente; non si certificano effetti ulteriori o modifiche successive."
+        ],
+        "pending": [
+          "Leggere integralmente D.S. 212/2026, cartografie e avvisi BURL, BURT e BURU."
+        ],
+        "record_version": "314aa7069b42e570f8dadd45cc290eb366dd594bf624ad182d450e881786bd1d"
+      }
+    },
+    {
+      "id": "sar-serramanna-leni-219-2026",
+      "ref": "Det. SG Sardegna 219/2026",
+      "title": "Studio idrologico-idraulico del Torrente Leni · Serramanna",
+      "level": "Regionale",
+      "regions": [
+        "Sardegna"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-11-18",
+      "url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
+      "documents": [
+        {
+          "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+          "label": "Determinazione 219/2026 · PDF ufficiale",
+          "format": "pdf",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        },
+        {
+          "url": "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI",
+          "label": "BURAS n. 62 del 26 novembre 2026 · avviso",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        }
+      ],
+      "summary": "Approvazione dello studio idrologico-idraulico di un tratto di circa 1.700 metri del Torrente Leni, in fascia C geomorfologica, presso località Trunconi nel Comune di Serramanna.",
+      "focus": [
+        "Applicare lo studio al tratto idraulicamente significativo del Torrente Leni",
+        "Coordinare le risultanze con la VIA-PNIEC dell’impianto agrivoltaico Serramanna",
+        "Consultare l’elaborato R.25 richiamato dalla determina"
+      ],
+      "kind": "Studio PAI",
+      "status": "In vigore · pubblicato nel BURAS n. 62 del 26 novembre 2026",
+      "source_kind": "Determinazione e portale ufficiale dell’Autorità di bacino",
+      "note": "La determina approva lo studio ai sensi degli artt. 30-bis e 51 delle NTA PAI. L’elaborato tecnico R.25 non è incluso nella pagina dell’atto e non è stato letto.",
+      "checked": "2026-12-09",
+      "relations": [
+        {
+          "type": "Quadro PAI/PGRA regionale",
+          "id": "dist-sard"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "text": "Scheda creata dopo lettura integrale della Determinazione 219/2026, della pagina ufficiale e dell’avviso BURAS; l’elaborato R.25 resta da acquisire."
+        }
+      ],
+      "document_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+      "document_label": "Determinazione 219/2026 · PDF ufficiale",
+      "document_note": "Letti integralmente le tre pagine della determina e l’avviso BURAS; non acquisito lo studio R.25.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+          "note": "Il dispositivo approva uno studio idrologico-idraulico finalizzato alla determinazione della pericolosità idraulica del Torrente Leni."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2026-12-09",
+        "scope": "Identità, oggetto, istruttoria, dispositivo di approvazione, stato ufficiale e avviso BURAS; non l’elaborato tecnico R.25.",
+        "outcome": "partial",
+        "legal_state": "in_force",
+        "source_urls": [
+          "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+          "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
+          "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI"
+        ],
+        "claims": [
+          {
+            "aspect": "approval",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+            "locator": "pagina 3, dispositivo",
+            "finding": "La Determinazione 219/2026 approva lo studio idrologico-idraulico del tratto del Torrente Leni ai sensi degli artt. 30-bis e 51 NTA PAI."
+          },
+          {
+            "aspect": "content",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+            "locator": "pagina 2, istruttoria ed elaborato",
+            "finding": "L’istruttoria favorevole riguarda circa 1.700 metri del Torrente Leni e richiama l’elaborato R.25 – Studio idrologico-idraulico."
+          },
+          {
+            "aspect": "effectiveness",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
+            "locator": "sezioni Stato e Pubblicazione",
+            "finding": "La pagina ufficiale indica lo stato In vigore e la pubblicazione nel BURAS il 26 novembre 2026."
+          },
+          {
+            "aspect": "status",
+            "source_url": "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI",
+            "locator": "avviso nel Bollettino n. 62 del 26 novembre 2026",
+            "finding": "L’avviso regionale rende nota l’approvazione dello studio con Determinazione 219/2026."
+          }
+        ],
+        "limitations": [
+          "Non è stato acquisito l’elaborato R.25 né verificata l’assenza di atti successivi."
+        ],
+        "pending": [
+          "Acquisire e leggere l’elaborato R.25 e verificare eventuali aggiornamenti successivi."
+        ],
+        "record_version": "c516946263e74c4ed3ae5d496ef0341c1e20819c339c2869f8116031f3ad1485"
+      }
+    },
+    {
+      "id": "bz-racines-pzp-1033-2026",
+      "ref": "D.G.P. Bolzano 1033/2026",
+      "title": "Modifica PZP Racines · Alphotel Tyrol, valanghe",
+      "level": "Provinciale",
+      "regions": [
+        "Trentino-Alto Adige"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio frane"
+      ],
+      "date": "2026-11-27",
+      "url": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+      "documents": [
+        {
+          "url": "https://api.integrations.services.siag.it/delibere/v1/delibere/0-1j1gC2zdLXQJ4pv1tWzA%3D%3D/document",
+          "label": "PDF ufficiale · D.G.P. Bolzano 1033/2026",
+          "format": "pdf",
+          "link_status": "unverified",
+          "link_checked": "2026-12-09"
+        }
+      ],
+      "summary": "Approvazione della modifica del piano delle zone di pericolo per la componente valanghe presso l’Hotel Alphotel Tyrol a Racines di Dentro.",
+      "focus": [
+        "La modifica riguarda la sola componente valanghe",
+        "Applicare la modifica esclusivamente all’ambito dell’Alphotel Tyrol",
+        "Acquisire il testo integrale e la pubblicazione nel Bollettino Ufficiale"
+      ],
+      "kind": "Piano",
+      "status": "Approvata dalla Giunta provinciale il 27 novembre 2026; efficacia da verificare",
+      "source_kind": "Elenco ufficiale delle deliberazioni della Provincia autonoma di Bolzano",
+      "note": "L’oggetto ufficiale qualifica espressamente la modifica come relativa alle valanghe. In base alla tassonomia, resta una modifica PZP ma confluisce nel tema frane/fenomeni gravitativi; il PDF non è stato acquisito per errore temporaneo del servizio documentale.",
+      "checked": "2026-12-09",
+      "relations": [
+        {
+          "type": "Disciplina degli interventi nelle zone di pericolo",
+          "id": "bz23"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "text": "Scheda creata sul solo oggetto ufficiale della D.G.P. 1033/2026; classificazione valanghe verificata, testo integrale ed efficacia restano pendenti."
+        }
+      ],
+      "document_url": "https://api.integrations.services.siag.it/delibere/v1/delibere/0-1j1gC2zdLXQJ4pv1tWzA%3D%3D/document",
+      "document_label": "Apri la delibera provinciale (PDF)",
+      "document_note": "Il servizio documentale ha restituito un errore temporaneo; non si attribuiscono contenuti oltre l’oggetto ufficiale.",
+      "topic_evidence": [
+        {
+          "category": "pai-frane",
+          "source": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+          "note": "L’oggetto ufficiale indica espressamente Valanghe; secondo la tassonomia il PZP conserva la propria natura ma non riceve il tema idraulico PZP."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2026-12-09",
+        "scope": "Identità, data, oggetto e componente valanghe esposti dall’elenco ufficiale; non testo integrale, cartografia o efficacia.",
+        "outcome": "partial",
+        "legal_state": "adopted",
+        "source_urls": [
+          "https://giunta-provinciale.provincia.bz.it/it/delibere"
+        ],
+        "claims": [
+          {
+            "aspect": "identity",
+            "source_url": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+            "locator": "seduta del 27 novembre 2026, deliberazione 1033",
+            "finding": "L’elenco ufficiale identifica la D.G.P. 1033/2026 del 27 novembre 2026 relativa al Comune di Racines e all’Alphotel Tyrol."
+          },
+          {
+            "aspect": "approval",
+            "source_url": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+            "locator": "oggetto della deliberazione 1033/2026",
+            "finding": "L’oggetto attesta l’approvazione della modifica al piano delle zone di pericolo, richiamando la deliberazione consiliare 26 del 16 ottobre 2026."
+          },
+          {
+            "aspect": "topics",
+            "source_url": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+            "locator": "oggetto, inciso ‘Valanghe’",
+            "finding": "La componente sostanziale dichiarata è valanghiva; non è documentata una componente idraulica."
+          }
+        ],
+        "limitations": [
+          "Il PDF ufficiale non è stato acquisito per errore 503/timeout; non sono verificati dispositivo, cartografia, pubblicazione o efficacia."
+        ],
+        "pending": [
+          "Acquisire e leggere integralmente il PDF e verificare la pubblicazione nel Bollettino Ufficiale."
+        ],
+        "record_version": "9096fdc355d28d33fe0269a2d726ad66cf059ee9bf00fd703a9ada6de9b6d866"
+      }
+    },
+    {
+      "id": "merid-pai-puglia-909-914-2026",
+      "ref": "D.S. Appennino Meridionale 909–914/2026",
+      "title": "Aggiornamento PAI idraulico Puglia · sei modifiche territoriali",
+      "level": "Distrettuale",
+      "regions": [
+        "Puglia"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-11-16",
+      "url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+      "documents": [
+        {
+          "url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+          "label": "Quadro ufficiale PAI idraulico UoM Puglia e Ofanto",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2026-12-09"
+        }
+      ],
+      "summary": "Il quadro ufficiale PAI idraulico registra sei modifiche approvate il 16 novembre 2026: Cerignola, due ambiti di Corato, Fasano, Molfetta e Orta Nova, con corrispondente allineamento del reticolo idrografico.",
+      "focus": [
+        "Cerignola: area urbana est-ovest, D.S. 909/2026",
+        "Corato: zona PIP/Lama di Grazie e ovest abitato/SP 231, D.S. 910 e 912/2026",
+        "Fasano, Molfetta e Orta Nova: D.S. 911, 913 e 914/2026"
+      ],
+      "kind": "Aggiornamento PAI",
+      "status": "Modifiche PAI idrauliche recepite nel quadro ufficiale aggiornato il 26 novembre 2026",
+      "source_kind": "Autorità di bacino distrettuale",
+      "note": "La pagina istituzionale elenca i sei decreti e li integra anche nell’allineamento del reticolo idrografico. I singoli decreti e i bollettini regionali non sono stati acquisiti: la scheda non attribuisce date di efficacia né dettagli cartografici ulteriori.",
+      "checked": "2026-12-09",
+      "relations": [
+        {
+          "type": "Quadro distrettuale",
+          "id": "dist-merid"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "text": "Scheda coordinata creata dopo lettura del quadro ufficiale PAI idraulico UoM Puglia/Ofanto aggiornato il 26 novembre 2026; i sei decreti e le pubblicazioni regionali restano da acquisire."
+        }
+      ],
+      "document_url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+      "document_label": "Quadro ufficiale PAI idraulico UoM Puglia e Ofanto",
+      "document_note": "Letto l’elenco istituzionale delle modifiche e dell’allineamento del reticolo; non letti i sei decreti.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+          "note": "La pagina è il quadro ufficiale del PAI pericolosità idraulica e registra le modifiche anche nel reticolo idrografico; non documenta un tema frane autonomo."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2026-12-09",
+        "scope": "Elenco ufficiale delle sei modifiche PAI idrauliche e allineamento del reticolo; non singoli decreti, bollettini o cartografie.",
+        "outcome": "partial",
+        "legal_state": "amended",
+        "source_urls": [
+          "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/"
+        ],
+        "claims": [
+          {
+            "aspect": "amendment",
+            "source_url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+            "locator": "sezione PAI Assetto Idraulico, righe D.S. 909–914/2026",
+            "finding": "Il quadro istituzionale registra modifiche PAI idrauliche per Cerignola, Corato, Fasano, Molfetta e Orta Nova con decreti 909–914 del 16 novembre 2026."
+          },
+          {
+            "aspect": "content",
+            "source_url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+            "locator": "sezione Reticolo idrografico, aggiornamento novembre 2026",
+            "finding": "La stessa pagina espone l’allineamento del reticolo UoM Puglia alle sei modifiche di perimetrazione."
+          },
+          {
+            "aspect": "version",
+            "source_url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+            "locator": "metadato pagina",
+            "finding": "La pagina ufficiale risulta aggiornata il 26 novembre 2026."
+          }
+        ],
+        "limitations": [
+          "Non sono stati acquisiti i sei decreti, i bollettini regionali o le cartografie; non è fissata una data di efficacia per i singoli ambiti."
+        ],
+        "pending": [
+          "Leggere i D.S. 909–914/2026, le pubblicazioni BURP e gli elaborati cartografici per separare le schede quando il perimetro documentale sarà completo."
+        ],
+        "record_version": "59aa0b301dbdac10ff95809fa983b40fd2d10e3a64a54e4619661d209299577a"
+      }
+    },
     {
       "id": "rd523",
       "ref": "R.D. 523/1904",
@@ -17359,6 +17772,115 @@
     }
   ],
   "runs": [
+    {
+      "date": "2026-12-09",
+      "type": "Controllo territoriale · ricognizione parziale",
+      "summary": "Censiti il D.S. AUBAC 212/2026 per Paglia, Chiani e affluenti, lo studio idraulico Sardegna 219/2026 sul Torrente Leni, la modifica PZP valanghe di Racines 1033/2026 e il quadro coordinato delle sei modifiche PAI idrauliche pugliesi 909–914/2026. Due ulteriori modifiche PZP di Bolzano restano candidate perché l’oggetto non consente di distinguere la componente idraulica da quella gravitativa. Il ciclo non è esaustivo.",
+      "checked": [
+        "centr-pai-paglia-chiani-212-2026",
+        "sar-serramanna-leni-219-2026",
+        "bz-racines-pzp-1033-2026",
+        "merid-pai-puglia-909-914-2026",
+        "dist-po",
+        "dist-sett",
+        "dist-merid",
+        "dist-sard",
+        "dist-sici",
+        "bz23"
+      ],
+      "territories": [
+        "Appennino Centrale: raccolta ufficiale decreti di pianificazione, dettaglio D.S. 212/2026 e notizia istituzionale",
+        "Sardegna: determinazioni del Segretario generale, Determinazione 219/2026 e BURAS 62/2026",
+        "Provincia autonoma di Bolzano: sedute del 27 novembre e 4 dicembre 2026",
+        "Appennino Meridionale: quadro PAI idraulico UoM Puglia e Ofanto e registro pubblicazioni Puglia 2026",
+        "Distretto del Po: pagina varianti PAI in corso",
+        "Appennino Settentrionale: servizio ufficiale variante PGRA 2026",
+        "Sicilia: raccolte ufficiali PAI approvati e proposte adottate 2026"
+      ],
+      "read_urls": [
+        "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+        "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
+        "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+        "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
+        "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+        "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI",
+        "https://api.integrations.services.siag.it/delibere/v1/delibere?rows=100&page=1&onlyLastSession=true&from=2021-01-01&orderBy=number%7Cdesc",
+        "https://giunta-provinciale.provincia.bz.it/it/delibere",
+        "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+        "https://www.distrettoappenninomeridionale.it/modifiche-e-varianti-al-piano-assetto-idrogeologico/registro-pubblicazioni-ds-2026-Puglia/",
+        "https://pai.adbpo.it/varianti-in-corso-2/",
+        "https://geodataserver.appenninosettentrionale.it/arcgis/rest/services/Pericolosita_Alluvione/mappa_variante_pericolosita2026/MapServer/0",
+        "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-anno-2026",
+        "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/anno-2026-proposte-aggiornamento-pai-adottati-dsg"
+      ],
+      "source_findings": [
+        {
+          "source_url": "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
+          "result": "Il D.S. 212/2026 approva l’aggiornamento definitivo PAI Tevere per Paglia, Chiani e affluenti; la raccolta indica le pubblicazioni regionali del 12, 18 e 24 novembre 2026."
+        },
+        {
+          "source_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
+          "result": "La Determinazione 219/2026 approva lo studio idraulico di circa 1.700 metri del Torrente Leni; la pagina ufficiale e il BURAS 62/2026 ne attestano pubblicazione e stato in vigore."
+        },
+        {
+          "source_url": "https://giunta-provinciale.provincia.bz.it/it/delibere",
+          "result": "La seduta del 27 novembre espone le D.G.P. 1032 e 1033; la 1033 è espressamente valanghe. La seduta del 4 dicembre espone la D.G.P. 1053, senza componente di pericolosità nell’oggetto."
+        },
+        {
+          "source_url": "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
+          "result": "La pagina aggiornata il 26 novembre registra le modifiche PAI idrauliche D.S. 909–914/2026 e l’allineamento del reticolo per sei ambiti pugliesi."
+        },
+        {
+          "source_url": "https://pai.adbpo.it/varianti-in-corso-2/",
+          "result": "La pagina continua a elencare CIP 13/2025, Enza 91/2025, Terdoppio 5/2026 e Mera 27/2026, senza nuove voci."
+        },
+        {
+          "source_url": "https://geodataserver.appenninosettentrionale.it/arcgis/rest/services/Pericolosita_Alluvione/mappa_variante_pericolosita2026/MapServer/0",
+          "result": "Il servizio descrive ancora il progetto di variante PGRA adottato con delibera 62/2026 in fase di consultazione."
+        },
+        {
+          "source_url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/anno-2026-proposte-aggiornamento-pai-adottati-dsg",
+          "result": "La raccolta delle proposte adottate resta aggiornata al 24 settembre 2026 e termina ai D.S.G. 816–821; non espone proposte successive."
+        }
+      ],
+      "errors": [
+        "Bolzano: il download dei PDF delle D.G.P. 1032, 1033 e 1053 ha restituito 503/timeout; per la 1033 è pubblicato soltanto quanto attestato dall’oggetto ufficiale.",
+        "Bolzano: le D.G.P. 1032 e 1053 restano candidate non pubblicate perché l’oggetto non distingue la componente idraulica da frane/valanghe.",
+        "AUBAC: il PDF D.S. 212/2026 e le cartografie sono raggiungibili dal dettaglio ufficiale ma non sono stati estratti integralmente; i tre avvisi regionali non sono stati letti.",
+        "Appennino Meridionale: i D.S. 909–914/2026 e i relativi BURP non sono stati acquisiti; pubblicato solo il quadro coordinato attestato dalla pagina istituzionale."
+      ],
+      "limitations": [
+        "Ricognizione circoscritta alle URL elencate; non copre integralmente regioni, province, comuni, gestori, albi, allegati, cartografie o catene degli atti.",
+        "L’assenza di ulteriori modifiche vale soltanto per il perimetro letto e non colma l’intervallo di monitoraggio territoriale successivo al 31 ottobre 2026.",
+        "Le raccolte Sicilia non sostituiscono la lettura dei singoli atti già presenti nella coda documentale.",
+        "Le revisioni documentali delle schede preesistenti non sono state aggiornate da controlli di elenco o raggiungibilità."
+      ],
+      "updated_records": [],
+      "new_records": [
+        "centr-pai-paglia-chiani-212-2026",
+        "sar-serramanna-leni-219-2026",
+        "bz-racines-pzp-1033-2026",
+        "merid-pai-puglia-909-914-2026"
+      ],
+      "execution": {
+        "id": "local-territorial-20261209-100308",
+        "id_origin": "Identificativo locale generato per questa esecuzione; identificativo del servizio non disponibile.",
+        "started_at": "2026-12-09T10:03:08+01:00",
+        "finished_at": "2026-12-09T10:09:46+01:00",
+        "outcome": "parziale",
+        "publication": {
+          "outcome": "in_attesa",
+          "last_valid_result": "published_github_pages",
+          "publication_history": [
+            {
+              "outcome": "in_attesa",
+              "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-10-31",
       "type": "Controllo territoriale · ricognizione parziale",

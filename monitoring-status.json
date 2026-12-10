@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T05:47:32Z",
+  "checked_at": "2026-12-10T22:53:36Z",
   "national": {
-    "state": "in_attesa",
-    "last_completed_at": "2026-12-09T22:08:21+01:00",
+    "state": "completato",
+    "last_completed_at": "2026-12-10T23:52:16+01:00",
     "expected_date": "2026-12-10",
     "deadline_local": "16:00 Europe/Rome",
-    "checkpoint_end": "2026-12-09T21:08:21Z",
+    "checkpoint_end": "2026-12-10T22:52:16Z",
     "checkpoint_consistent": true,
     "latest_run": {
-      "id": 48405617170,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48405617170",
+      "id": 48666729739,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48666729739",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-09T21:08:11Z",
-      "updated_at": "2026-12-09T21:09:50Z"
+      "created_at": "2026-12-10T22:52:06Z",
+      "updated_at": "2026-12-10T22:53:26Z"
     },
     "scope": {
       "monitored_ids": [
@@ -156,6 +156,13 @@
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
+    },
+    {
+      "code": "TERRITORIAL_MISSING",
+      "severity": "error",
+      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
+      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
+      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -656,8 +663,16 @@
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391",
       "recorded_at": "2026-12-09T09:14:23Z"
+    },
+    {
+      "code": "TERRITORIAL_MISSING",
+      "severity": "error",
+      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
+      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
+      "event_id": "374b95f8b4de9988856a0a54",
+      "recorded_at": "2026-12-10T22:53:36Z"
     }
   ],
-  "has_errors": false,
-  "repository_sha": "42846944823ecc2bb17fed0452a972795ba8c3ab"
+  "has_errors": true,
+  "repository_sha": "1474b820246d16ef7292fea2e2a5c489a13bdb1b"
 }

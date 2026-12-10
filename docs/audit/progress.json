@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "dist-alpi",
       "dist-centr",
-      "dist-merid"
+      "dist-merid",
+      "dist-po"
     ],
     "requests": 8,
     "tasks": {
@@ -9040,6 +9040,14 @@
       "dist-alpi": {
         "task_version": "9f3db8de44c1d135f231fe791b71784798f5f3f8e3a83a004188ea250fd412d9",
         "prepared_at": "2026-12-07T17:29:55.414431+00:00"
+      },
+      "dist-centr": {
+        "task_version": "f621f9ae0de0b673d352fddf106a5cea2f3978873ac9e60d71c61319ebe7da50",
+        "prepared_at": "2026-12-10T21:17:52.870506+00:00"
+      },
+      "dist-merid": {
+        "task_version": "cdb62e822ef5b15943f2c90719ca0307a2beadded5ee9903ef0ce09255765a92",
+        "prepared_at": "2026-12-10T21:17:52.870506+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9423,6 +9431,27 @@
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
+      "https://pai.adbpo.it/wp-content/uploads/2025/05/NA_PAI-PO.pdf": {
+        "url": "https://pai.adbpo.it/wp-content/uploads/2025/05/NA_PAI-PO.pdf",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://pai.adbpo.it/wp-content/uploads/2025/05/NA_PAI-PO.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"76dff-63514a3bdb1c0\"",
+        "last_modified": "Wed, 14 May 2025 08:50:23 GMT",
+        "body_complete": true,
+        "sample_bytes": 486911,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "a8a9af054074a143fde62c023ad8d24e4ecadddcb979d6141d0af826f8885ab8",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
       "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/": {
         "url": "https://distrettoalpiorientali.it/piano-gestione-rischio-alluvioni/",
         "checked_at": "2026-12-07T17:29:55.414431+00:00",
@@ -9484,6 +9513,27 @@
           "checked_at": "2026-10-09T13:45:46.797483+00:00",
           "sha256": "77174d654342e7db3873730102bc580d8010ef9fe42cacdb981a3aa5dbcfbbc8"
         }
+      },
+      "https://cms.aubac.it/sites/default/files/2026-06/PAI%20IDRAULICO%20-%20NTA%20-%20CIP%2026.05.2026%20-TESTO%20DEFINITIVO%20ADOTTATO.pdf": {
+        "url": "https://cms.aubac.it/sites/default/files/2026-06/PAI%20IDRAULICO%20-%20NTA%20-%20CIP%2026.05.2026%20-TESTO%20DEFINITIVO%20ADOTTATO.pdf",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://cms.aubac.it/sites/default/files/2026-06/PAI%20IDRAULICO%20-%20NTA%20-%20CIP%2026.05.2026%20-TESTO%20DEFINITIVO%20ADOTTATO.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"cc900-653575f68181b\"",
+        "last_modified": "Wed, 03 Jun 2026 11:03:08 GMT",
+        "body_complete": true,
+        "sample_bytes": 837888,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "f09d865af4f3903175e663e04d924ff952e85640df4aae481c3da2eaa70aa6df",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
       },
       "https://aubac.it/pai-distrettuale-idraulico": {
         "url": "https://aubac.it/pai-distrettuale-idraulico",
@@ -9556,6 +9606,27 @@
           "sha256": "5776e58482ace985c3a80fdac64ee0af97e9b30c3e60836d599bb163e4b3b36c"
         }
       },
+      "https://webgis.abdac.it/portal/apps/experiencebuilder/experience/?id=c59f7b386ca24729852cf2dcf8e2f936": {
+        "url": "https://webgis.abdac.it/portal/apps/experiencebuilder/experience/?id=c59f7b386ca24729852cf2dcf8e2f936",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://webgis.abdac.it/portal/apps/experiencebuilder/experience/?id=c59f7b386ca24729852cf2dcf8e2f936",
+        "content_type": "text/html",
+        "etag": "W/\"4924-1793696622164\"",
+        "last_modified": "Tue, 03 Nov 2026 09:03:42 GMT",
+        "body_complete": true,
+        "sample_bytes": 4924,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Experience",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "e3ab7c7f34285f397c5b42e64bf49e3e503a31a2673fbd65f931d45f570e956a",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
       "https://www.gazzettaufficiale.it/eli/id/2017/12/16/17R00266/s3": {
         "url": "https://www.gazzettaufficiale.it/eli/id/2017/12/16/17R00266/s3",
         "checked_at": "2026-10-19T11:12:38.508560+00:00",
@@ -9597,6 +9668,123 @@
         "semantic_verification": "not_performed_by_access_check",
         "error": "<urlopen error timed out>",
         "technical_state": "needs_attention"
+      },
+      "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/": {
+        "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 185619,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": true,
+        "identity_candidate": "Piano gestione alluvioni | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
+        "identity_basis": "HTML title only",
+        "technical_state": "needs_attention",
+        "sha256": "1b14f5693a22b71607f325ea9bcba9269f33b5810727f662dfda043ad724fc88",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:48.264517+00:00",
+          "sha256": "e4e5e45fa041a7bd60ae4de3e499877141b8a27f7883300349c3e1191931c649"
+        }
+      },
+      "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/ii-ciclo-2016-2021/": {
+        "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/ii-ciclo-2016-2021/",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/ii-ciclo-2016-2021/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 293006,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "II Ciclo 2016-2021 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "b89da83087ba4333875cab959cb94e9c19ee89b3b706f0c54b83634e4b553ef1",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:48.586022+00:00",
+          "sha256": "28fde5450de2eca74e43ae0f6b6ef061c4cdf412ec3f28ace7cc36bcefa11476"
+        }
+      },
+      "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/DPCM%201%C2%B0%20DICEMBRE%202022%20-%20approvazione%20I%20aggiornamento%20PGRA%20-%20II%20ciclo.pdf": {
+        "url": "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/DPCM%201%C2%B0%20DICEMBRE%202022%20-%20approvazione%20I%20aggiornamento%20PGRA%20-%20II%20ciclo.pdf",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/DPCM%201%C2%B0%20DICEMBRE%202022%20-%20approvazione%20I%20aggiornamento%20PGRA%20-%20II%20ciclo.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Fri, 10 Feb 2023 10:22:49 GMT",
+        "body_complete": true,
+        "sample_bytes": 163346,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "f07b23cd172435e217e01931835ae90ffdfb34b03204e070e8b6f73db8415b4d",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/AGGIORNAMENTO%20MAPPE%20II%20CICLO/RELAZIONE%20METODOLOGICA.pdf": {
+        "url": "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/AGGIORNAMENTO%20MAPPE%20II%20CICLO/RELAZIONE%20METODOLOGICA.pdf",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/AGGIORNAMENTO%20MAPPE%20II%20CICLO/RELAZIONE%20METODOLOGICA.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Tue, 04 Jan 2022 10:56:46 GMT",
+        "body_complete": true,
+        "sample_bytes": 767361,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "f4182b116638210ac8e2580ae7a6cfdae13e8ac4a29697de70b4571d88e8f777",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/iii-ciclo-2022-2027/": {
+        "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/iii-ciclo-2022-2027/",
+        "checked_at": "2026-12-10T21:17:52.870506+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/iii-ciclo-2022-2027/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 208446,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "III Ciclo 2022-2027 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "adf980128947f6443c5e18cb8c49d9af8ffa9dc40faed489b249c970fefd70cc",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:49.370701+00:00",
+          "sha256": "a4f071d12dadd7fc9318240b88948efd89fa1a7bb853c2906a1b8a3294ad67a3"
+        }
       },
       "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario": {
         "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario",
@@ -13634,7 +13822,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -13645,7 +13833,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           }
         ]
@@ -13735,20 +13923,20 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:46.854976+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://webgis.abdac.it/portal/apps/experiencebuilder/experience/?id=c59f7b386ca24729852cf2dcf8e2f936",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Experience",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:47.304480+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -13782,9 +13970,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:49.370701+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.distrettoappenninomeridionale.it/images/_PGRA/II%20ciclo%202019/PIANO%20VIGENTE/DPCM%201%C2%B0%20DICEMBRE%202022%20-%20approvazione%20I%20aggiornamento%20PGRA%20-%20II%20ciclo.pdf",
@@ -13793,42 +13981,42 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:48.990549+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/",
-            "available": true,
+            "available": false,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Piano gestione alluvioni | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:48.264517+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/ii-ciclo-2016-2021/",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "II Ciclo 2016-2021 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:48.586022+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.distrettoappenninomeridionale.it/piano-gestione-alluvioni/iii-ciclo-2022-2027/",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "III Ciclo 2022-2027 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:49.370701+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -13863,9 +14051,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:44.699585+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-10T21:17:52.870506+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://pianoalluvioni.adbpo.it/piano-di-gestione-del-rischio-alluvioni-2021-2027/",

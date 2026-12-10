@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T21:10:08Z",
+  "checked_at": "2026-12-10T05:47:32Z",
   "national": {
-    "state": "completato",
+    "state": "in_attesa",
     "last_completed_at": "2026-12-09T22:08:21+01:00",
-    "expected_date": "2026-12-09",
+    "expected_date": "2026-12-10",
     "deadline_local": "16:00 Europe/Rome",
     "checkpoint_end": "2026-12-09T21:08:21Z",
     "checkpoint_consistent": true,
@@ -659,5 +659,5 @@
     }
   ],
   "has_errors": false,
-  "repository_sha": "f2f2e13f93ec3307cfa47ccbd77ba8dbc1b670e2"
+  "repository_sha": "42846944823ecc2bb17fed0452a972795ba8c3ab"
 }

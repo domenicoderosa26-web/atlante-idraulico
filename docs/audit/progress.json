@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "dist-centr",
-      "dist-merid",
-      "dist-po"
+      "dist-po",
+      "dist-sard",
+      "dist-sett"
     ],
     "requests": 8,
     "tasks": {
@@ -9048,6 +9048,14 @@
       "dist-merid": {
         "task_version": "cdb62e822ef5b15943f2c90719ca0307a2beadded5ee9903ef0ce09255765a92",
         "prepared_at": "2026-12-10T21:17:52.870506+00:00"
+      },
+      "dist-po": {
+        "task_version": "f6ec5e4a52bcf96042bca489587f0396fe0a52ad34543acf4852322021397ba7",
+        "prepared_at": "2026-12-14T23:19:19.540746+00:00"
+      },
+      "dist-sard": {
+        "task_version": "b98aa5e760a34e9d89f5a6e89513854aef7a775dd6d29cd3b31e2c4d13e1131e",
+        "prepared_at": "2026-12-14T23:19:19.540746+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9431,6 +9439,31 @@
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
+      "https://pianoalluvioni.adbpo.it/piano-di-gestione-del-rischio-alluvioni-2021-2027/": {
+        "url": "https://pianoalluvioni.adbpo.it/piano-di-gestione-del-rischio-alluvioni-2021-2027/",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://pianoalluvioni.adbpo.it/piano-di-gestione-del-rischio-alluvioni-2021-2027/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 65698,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Piano di Gestione del Rischio alluvioni 2021-2027 &#8211; Piano Alluvioni del Bacino del Po",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "5c3dc5b3f86e7afbd0d01c8ad1b89ec132ff5069546db02a5840c10bd2faead3",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:44.683625+00:00",
+          "sha256": "2101b16e2dab69d0be9f956d1cc417b432646e4ff5e7b0ec3474bfcf2f06251a"
+        }
+      },
       "https://pai.adbpo.it/wp-content/uploads/2025/05/NA_PAI-PO.pdf": {
         "url": "https://pai.adbpo.it/wp-content/uploads/2025/05/NA_PAI-PO.pdf",
         "checked_at": "2026-12-10T21:17:52.870506+00:00",
@@ -9449,6 +9482,27 @@
         "identity_basis": "PDF signature only",
         "technical_state": "available",
         "sha256": "a8a9af054074a143fde62c023ad8d24e4ecadddcb979d6141d0af826f8885ab8",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.adbpo.it/PAI/PAI_PROG_VARIANTE_2026/delibera_CIP_13_2025_variante_PAI_Po_signed_signed.pdf": {
+        "url": "https://www.adbpo.it/PAI/PAI_PROG_VARIANTE_2026/delibera_CIP_13_2025_variante_PAI_Po_signed_signed.pdf",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.adbpo.it/PAI/PAI_PROG_VARIANTE_2026/delibera_CIP_13_2025_variante_PAI_Po_signed_signed.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Tue, 30 Dec 2025 11:12:41 GMT",
+        "body_complete": true,
+        "sample_bytes": 765976,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "337f052b28790459fa02e6aa73aa982421a3790c71851b8ca5fd81694c8afe0d",
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
@@ -9785,6 +9839,73 @@
           "checked_at": "2026-10-09T13:45:49.370701+00:00",
           "sha256": "a4f071d12dadd7fc9318240b88948efd89fa1a7bb853c2906a1b8a3294ad67a3"
         }
+      },
+      "https://autoritadibacino.regione.sardegna.it/pianificazione/piano-di-gestione-del-rischio-alluvioni-p-g-r-a/": {
+        "url": "https://autoritadibacino.regione.sardegna.it/pianificazione/piano-di-gestione-del-rischio-alluvioni-p-g-r-a/",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://autoritadibacino.regione.sardegna.it/pianificazione/piano-di-gestione-del-rischio-alluvioni-p-g-r-a/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 101413,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Piano di gestione del rischio alluvioni (P.G.R.A.) - Autorità di Bacino della Sardegna",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "0122e3170c952f4d272b086fe9a28eee4546a3658ad373b11bfc0f6742230eea",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:49.898959+00:00",
+          "sha256": "fae33426918b11f8c12b858d6c1e1918a3535a759d08d43909eb67f47a5703ea"
+        }
+      },
+      "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/06/Testo-coordinato-N.A.-PAI-modifiche-CI-n.-8-del-25.05.2026.pdf": {
+        "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/06/Testo-coordinato-N.A.-PAI-modifiche-CI-n.-8-del-25.05.2026.pdf",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/06/Testo-coordinato-N.A.-PAI-modifiche-CI-n.-8-del-25.05.2026.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"115374-653cc7067bf9e\"",
+        "last_modified": "Tue, 09 Jun 2026 06:43:04 GMT",
+        "body_complete": true,
+        "sample_bytes": 1135476,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "24138ca34c131b3efd5602bc6acb1a0f6d4ca986be46d33d6518d092813c1442",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://pianogestionerischioalluvioni.regione.sardegna.it/documenti/1_617_20211222110339.pdf": {
+        "url": "https://pianogestionerischioalluvioni.regione.sardegna.it/documenti/1_617_20211222110339.pdf",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://pianogestionerischioalluvioni.regione.sardegna.it/documenti/1_617_20211222110339.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"738013c8-1b8911-5d3b93c6fea4b\"",
+        "last_modified": "Wed, 22 Dec 2021 10:03:39 GMT",
+        "body_complete": true,
+        "sample_bytes": 1804561,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "49ea3aac181dc035bbd0ff47b4a8d4fac6fbef9eeffa55bb0632e80c246f957c",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
       },
       "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario": {
         "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario",
@@ -11032,6 +11153,73 @@
         "technical_state": "blocked",
         "error": "URL non autorizzato",
         "semantic_verification": "not_performed_by_access_check"
+      },
+      "https://pianoalluvioni.adbpo.it/piano-gestione-rischio-alluvioni-2021/": {
+        "url": "https://pianoalluvioni.adbpo.it/piano-gestione-rischio-alluvioni-2021/",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://pianoalluvioni.adbpo.it/piano-gestione-rischio-alluvioni-2021/",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 74805,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Il Piano di Gestione Rischio Alluvioni 2021 &#8211; Piano Alluvioni del Bacino del Po",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "756793fa7e9303229614aa6bfb9a6882db5c713d4e008ce9b96556f575f00f04",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-10T10:26:48.482397+00:00",
+          "sha256": "8733ea78b9c0de9c1d8af53cdb8d4892164387d37e2c9f740f780a432ab5950e"
+        }
+      },
+      "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/00_relazione_metodologica/RELAZIONE_PGRA_Rev.Giugno2022.pdf": {
+        "url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/00_relazione_metodologica/RELAZIONE_PGRA_Rev.Giugno2022.pdf",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/00_relazione_metodologica/RELAZIONE_PGRA_Rev.Giugno2022.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Wed, 03 Aug 2022 08:17:07 GMT",
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "c209209767ebe629a07c1a2f7df99f416415a6ed6d08f92b5b2ab57f683cc7b0",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
+      "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/allegato1_programma_misure/Programma_misure_secondo_ciclo_parte_A_Rev20220630.pdf": {
+        "url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/allegato1_programma_misure/Programma_misure_secondo_ciclo_parte_A_Rev20220630.pdf",
+        "checked_at": "2026-12-14T23:19:19.540746+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/allegato1_programma_misure/Programma_misure_secondo_ciclo_parte_A_Rev20220630.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Wed, 03 Aug 2022 08:16:36 GMT",
+        "body_complete": true,
+        "sample_bytes": 1224696,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "7a3e187d3bc3016ba6630409a7f49a7dfcda80385a289234b82361d8b34ac9c3",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
       },
       "https://atticonsiglio.consiglio.basilicata.it/AD_Elenco_Leggi": {
         "url": "https://atticonsiglio.consiglio.basilicata.it/AD_Elenco_Leggi",
@@ -12766,7 +12954,7 @@
             "identity_candidate": "PAI Distrettuale Frane | AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -12845,7 +13033,7 @@
             "identity_candidate": "PAI Distrettuale Idraulico | AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13768,7 +13956,7 @@
             "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
             "body_complete": true,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13779,7 +13967,7 @@
             "identity_candidate": "DECRETO LEGISLATIVO 30 aprile 1992, n. 285 - Normattiva",
             "body_complete": true,
             "checked_at": "2026-12-04T06:18:33.984103+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -13811,7 +13999,7 @@
             "identity_candidate": "Piano Gestione Rischio Alluvioni - Autorità di bacino Distrettuale delle Alpi Orientali",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13869,7 +14057,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13880,7 +14068,7 @@
             "identity_candidate": "P.S.5: la cartografia del Piano per il tratto metropolitano del Tevere è online sul WebGIS AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13891,7 +14079,7 @@
             "identity_candidate": "PAI Distrettuale Frane | AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13902,7 +14090,7 @@
             "identity_candidate": "PAI Distrettuale Idraulico | AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13913,7 +14101,7 @@
             "identity_candidate": "Piano di gestione del rischio alluvioni (PGRA) | AUBAC",
             "body_complete": true,
             "checked_at": "2026-12-07T17:29:55.414431+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -13993,7 +14181,7 @@
             "identity_candidate": "Piano gestione alluvioni | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -14060,22 +14248,22 @@
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Piano di Gestione del Rischio alluvioni 2021-2027 &#8211; Piano Alluvioni del Bacino del Po",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:44.683625+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://pianoalluvioni.adbpo.it/piano-gestione-rischio-alluvioni-2021/",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Il Piano di Gestione Rischio Alluvioni 2021 &#8211; Piano Alluvioni del Bacino del Po",
             "body_complete": true,
-            "checked_at": "2026-10-10T10:26:48.482397+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.adbpo.it/PAI/PAI_PROG_VARIANTE_2026/delibera_CIP_13_2025_variante_PAI_Po_signed_signed.pdf",
@@ -14084,9 +14272,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:45.144348+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/00_relazione_metodologica/RELAZIONE_PGRA_Rev.Giugno2022.pdf",
@@ -14095,9 +14283,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-10T10:26:48.483395+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.adbpo.it/PDGA_Documenti_Piano/PGRA2021/Piano_2021/allegato1_programma_misure/Programma_misure_secondo_ciclo_parte_A_Rev20220630.pdf",
@@ -14106,9 +14294,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-10T10:26:48.483395+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -14136,11 +14324,11 @@
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Piano di gestione del rischio alluvioni (P.G.R.A.) - Autorità di Bacino della Sardegna",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:49.898959+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/06/Testo-coordinato-N.A.-PAI-modifiche-CI-n.-8-del-25.05.2026.pdf",
@@ -14149,9 +14337,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:50.301781+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://pianogestionerischioalluvioni.regione.sardegna.it/documenti/1_617_20211222110339.pdf",
@@ -14160,9 +14348,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:50.345482+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -16649,9 +16837,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:45.144348+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-14T23:19:19.540746+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },

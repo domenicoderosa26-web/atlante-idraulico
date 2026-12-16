@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T07:24:18Z",
+  "checked_at": "2026-12-16T17:17:59Z",
   "national": {
     "state": "completato",
     "last_completed_at": "2026-12-16T03:22:51+01:00",
@@ -9,13 +9,13 @@
     "checkpoint_end": "2026-12-16T02:22:51Z",
     "checkpoint_consistent": true,
     "latest_run": {
-      "id": 49700965115,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/49700965115",
+      "id": 49857147061,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/49857147061",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-16T02:22:40Z",
-      "updated_at": "2026-12-16T02:24:15Z"
+      "created_at": "2026-12-16T17:17:30Z",
+      "updated_at": "2026-12-16T17:17:43Z"
     },
     "scope": {
       "monitored_ids": [
@@ -60,15 +60,15 @@
       {
         "name": "deploy",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "skipped"
       },
       {
         "name": "finalize",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "skipped"
       }
     ],
-    "api_step_executed": true
+    "api_step_executed": false
   },
   "territorial": {
     "state": "parziale",
@@ -156,6 +156,13 @@
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
+    },
+    {
+      "code": "TERRITORIAL_MISSING",
+      "severity": "error",
+      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
+      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
+      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -666,6 +673,6 @@
       "recorded_at": "2026-12-10T22:53:36Z"
     }
   ],
-  "has_errors": false,
-  "repository_sha": "443655696074297946e9db5510191eb0eb261858"
+  "has_errors": true,
+  "repository_sha": "d3707930dedb92846c40b9d86d9f99310b800c45"
 }

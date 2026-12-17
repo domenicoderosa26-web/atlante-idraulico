@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "dist-po",
-      "dist-sard",
-      "dist-sett"
+      "dist-sett",
+      "dist-sici",
+      "dl152"
     ],
     "requests": 8,
     "tasks": {
@@ -9056,6 +9056,10 @@
       "dist-sard": {
         "task_version": "b98aa5e760a34e9d89f5a6e89513854aef7a775dd6d29cd3b31e2c4d13e1131e",
         "prepared_at": "2026-12-14T23:19:19.540746+00:00"
+      },
+      "dist-sett": {
+        "task_version": "fddf1bd152a9a111747f63a37cc8e86d56c6a60a2e7e8de2ff7280b0657011bf",
+        "prepared_at": "2026-12-17T11:53:54.157274+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -9543,6 +9547,123 @@
         "error": "HTTP Error 404: ",
         "technical_state": "needs_attention"
       },
+      "https://www.appenninosettentrionale.it/itc/?page_id=2910": {
+        "url": "https://www.appenninosettentrionale.it/itc/?page_id=2910",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.appenninosettentrionale.it/itc/?page_id=2910",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 129498,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": true,
+        "identity_candidate": "PIANO GESTIONE RISCHIO ALLUVIONI &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
+        "identity_basis": "HTML title only",
+        "technical_state": "needs_attention",
+        "sha256": "9369f60430b0981c8f8660d52211b8ac1226606582e4482f136e14dc92c8b5e0",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:45.970019+00:00",
+          "sha256": "fd74fc71a581dc0c3faa42637e545343a3830b86c29797148a14ec1bdfaf3d32"
+        }
+      },
+      "https://www.appenninosettentrionale.it/rep/distretto/pgra/G_UFF_07022023%20N.%2032_DPCM_PGRA.pdf": {
+        "url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/G_UFF_07022023%20N.%2032_DPCM_PGRA.pdf",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/G_UFF_07022023%20N.%2032_DPCM_PGRA.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"3f668f-5f491bdb8e680\"",
+        "last_modified": "Mon, 13 Feb 2023 09:47:54 GMT",
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "65941cfa4849d841c85301ec7619622aba4d3ebeb5b2150805367b1d5edc0981",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
+      "https://www.appenninosettentrionale.it/rep/distretto/pgra/Disciplina%20di%20Piano.pdf": {
+        "url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/Disciplina%20di%20Piano.pdf",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/Disciplina%20di%20Piano.pdf",
+        "content_type": "application/pdf",
+        "etag": "\"52062-5d68bf47a3080\"",
+        "last_modified": "Thu, 27 Jan 2022 08:17:54 GMT",
+        "body_complete": true,
+        "sample_bytes": 335970,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "1b820942264a4e7d5808d39263e0d8ec84cb274bcdeaabb0172d1570e257a0eb",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.appenninosettentrionale.it/itc/?page_id=1512": {
+        "url": "https://www.appenninosettentrionale.it/itc/?page_id=1512",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.appenninosettentrionale.it/itc/?page_id=1512",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 109645,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": true,
+        "identity_candidate": "Disciplina di Piano (PGRA 2021 2027) &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
+        "identity_basis": "HTML title only",
+        "technical_state": "needs_attention",
+        "sha256": "c50ff62fa5d88880402a37f82859b5020d1e905dac34f0f60873e66859159c0c",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:46.605883+00:00",
+          "sha256": "bf636539b14cd3aad12cfad5d611f14f215b798ffea9b6f6a266e73d6efc943d"
+        }
+      },
+      "https://www.appenninosettentrionale.it/itc/?page_id=15866": {
+        "url": "https://www.appenninosettentrionale.it/itc/?page_id=15866",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.appenninosettentrionale.it/itc/?page_id=15866",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 118160,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": true,
+        "identity_candidate": "Piano di Gestione del Rischio Alluvioni 2027-2033 &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
+        "identity_basis": "HTML title only",
+        "technical_state": "needs_attention",
+        "sha256": "9781a0310f584582d290bd30d13d63f1ffd6a08ed77e0f6bc842b8a96284db69",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:46.688611+00:00",
+          "sha256": "02c455c91b82400349b765a91b908f098fabb060a7918e45cd2a2a7c968caffb"
+        }
+      },
       "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra": {
         "url": "https://aubac.it/piani-di-bacino/piano-di-gestione-del-rischio-alluvioni-pgra",
         "checked_at": "2026-12-07T17:29:55.414431+00:00",
@@ -9906,6 +10027,77 @@
         "sha256": "49ea3aac181dc035bbd0ff47b4a8d4fac6fbef9eeffa55bb0632e80c246f957c",
         "variation": "same",
         "comparison_scope": "complete_bytes"
+      },
+      "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/siti-tematici/pianificazione/stralcio": {
+        "url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/siti-tematici/pianificazione/stralcio",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/siti-tematici/pianificazione/stralcio",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": "\"1797508463\"",
+        "last_modified": "Thu, 17 Dec 2026 11:54:23 GMT",
+        "body_complete": true,
+        "sample_bytes": 233049,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "PAI - Piano stralcio di bacino per l&#039;Assetto Idrogeologico | Regione Siciliana",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "4f215e19707078276b873f301d2596809fe3d669d395fac6a1e1773a14690df3",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:55.080759+00:00",
+          "sha256": "83a489c0bf3cfa86ba682f8427ef20099f05ec10f60082974ab3e55d92a5e2e7"
+        }
+      },
+      "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-normativa": {
+        "url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-normativa",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-normativa",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": "\"1797508458\"",
+        "last_modified": "Thu, 17 Dec 2026 11:54:18 GMT",
+        "body_complete": true,
+        "sample_bytes": 233419,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "PAI - NORMATIVA | Regione Siciliana",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "f430c480f506fe1c98910f90f2268ccff2b8b9b150dd497edafb7498e3f501a4",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:55.260826+00:00",
+          "sha256": "46eb86cc43a56f5abe241441ea4a1904faa8de9aa1845bd9b20e55a6524256ae"
+        }
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/2023/02/08/32/sg/pdf#page=12": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2023/02/08/32/sg/pdf#page=12",
+        "checked_at": "2026-12-17T11:53:54.157274+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/2023/02/08/32/sg/pdf#page=12",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "732f1686ec3f33133e5305e4976b9f7cf3c4f11877de69459e649baedf89ab45",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
       },
       "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario": {
         "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario",
@@ -14378,36 +14570,36 @@
         "documents": [
           {
             "url": "https://www.appenninosettentrionale.it/itc/?page_id=1512",
-            "available": true,
+            "available": false,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Disciplina di Piano (PGRA 2021 2027) &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:46.605883+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.appenninosettentrionale.it/itc/?page_id=15866",
-            "available": true,
+            "available": false,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Piano di Gestione del Rischio Alluvioni 2027-2033 &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:46.688611+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.appenninosettentrionale.it/itc/?page_id=2910",
-            "available": true,
+            "available": false,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "PIANO GESTIONE RISCHIO ALLUVIONI &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:45.970019+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/Disciplina%20di%20Piano.pdf",
@@ -14416,9 +14608,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:46.489593+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.appenninosettentrionale.it/rep/distretto/pgra/G_UFF_07022023%20N.%2032_DPCM_PGRA.pdf",
@@ -14427,9 +14619,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:45:46.463432+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           }
         ]
       },
@@ -14461,31 +14653,31 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:45:55.486328+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-normativa",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "PAI - NORMATIVA | Regione Siciliana",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:55.260826+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/siti-tematici/pianificazione/stralcio",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "PAI - Piano stralcio di bacino per l&#039;Assetto Idrogeologico | Regione Siciliana",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:55.080759+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-17T11:53:54.157274+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.regione.sicilia.it/system/files/2021-05/DP_n.09_2021_approvazione_NdA.pdf",

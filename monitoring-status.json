@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T19:49:44Z",
+  "checked_at": "2026-12-19T12:18:18Z",
   "national": {
     "state": "completato",
-    "last_completed_at": "2026-12-18T13:51:38+01:00",
-    "expected_date": "2026-12-18",
+    "last_completed_at": "2026-12-19T13:16:29+01:00",
+    "expected_date": "2026-12-19",
     "deadline_local": "16:00 Europe/Rome",
-    "checkpoint_end": "2026-12-18T12:51:38Z",
+    "checkpoint_end": "2026-12-19T12:16:29Z",
     "checkpoint_consistent": true,
     "latest_run": {
-      "id": 50299007500,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/50299007500",
+      "id": 50486225718,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/50486225718",
       "event": "schedule",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-18T12:51:25Z",
-      "updated_at": "2026-12-18T12:53:56Z"
+      "created_at": "2026-12-19T12:16:14Z",
+      "updated_at": "2026-12-19T12:18:02Z"
     },
     "scope": {
       "monitored_ids": [
@@ -156,13 +156,6 @@
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
-    },
-    {
-      "code": "TERRITORIAL_MISSING",
-      "severity": "error",
-      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
-      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
-      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -673,6 +666,6 @@
       "recorded_at": "2026-12-10T22:53:36Z"
     }
   ],
-  "has_errors": true,
-  "repository_sha": "0c0bdc67841d3099f0a71d0a36c8bc1cfd302f1a"
+  "has_errors": false,
+  "repository_sha": "691ca4045bbf9251bc3b648969842aee9beb1e9e"
 }

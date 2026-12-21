@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "dist-sett",
       "dist-sici",
-      "dl152"
+      "dl152",
+      "dl39-riuso-2023"
     ],
     "requests": 8,
     "tasks": {
@@ -9060,10 +9060,89 @@
       "dist-sett": {
         "task_version": "fddf1bd152a9a111747f63a37cc8e86d56c6a60a2e7e8de2ff7280b0657011bf",
         "prepared_at": "2026-12-17T11:53:54.157274+00:00"
+      },
+      "dist-sici": {
+        "task_version": "9dbcab90725c59cbf8b65268821a8bbbd986ac020cef2f9a1d8bc839baad84bc",
+        "prepared_at": "2026-12-21T13:29:12.092432+00:00"
+      },
+      "dl152": {
+        "task_version": "102c6565d59bb0a61f73479b5c41e874eb5a993dd24a090af55108e1734f7f8a",
+        "prepared_at": "2026-12-21T13:29:12.092432+00:00"
+      },
+      "dl39-riuso-2023": {
+        "task_version": "562e87cb07aec5c3b9013de5c8750f64f8e5df79db776e09dcc973b45f320597",
+        "prepared_at": "2026-12-21T13:29:12.092432+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
     "receipts": {
+      "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2006-04-14&atto.codiceRedazionale=006G0171": {
+        "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2006-04-14&atto.codiceRedazionale=006G0171",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2006-04-14&atto.codiceRedazionale=006G0171",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 337229,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO LEGISLATIVO 3 aprile 2006, n. 152 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "c3f359900eea4fc3205711ac8f68b8e8b3d703bd66dd9b0dfd62061004694d24",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:45:34.824576+00:00",
+          "sha256": "d824059971bd580b2c20fad1f1e34f7a1ab0d8fb19ef3e8434d1448a00275e29"
+        }
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/2006/04/14/88/so/96/sg/pdf": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2006/04/14/88/so/96/sg/pdf",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/2006/04/14/88/so/96/sg/pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "30b33476b891b7759aaebb1edc7e148831fb565f832f11fef021bbf4b801837d",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
+      "https://www.parlamento.it/parlam/leggi/deleghe/06152dl2.htm": {
+        "url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl2.htm",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl2.htm",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 141320,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Dlgs 152/2006 - Norme in materia ambientale",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "593c193aeefc8d9037d17a7b653ed9c5c7e3f8be779c509af9db26ed815ef1eb",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
       "https://burp.regione.puglia.it/documents/20135/784664/REGOLAMENTO%2BREGIONALE%2B9%2Bdicembre%2B2013%2C%2Bn.%2B26%2B%28id%2B4906507%29.pdf/82bcb1fd-8b6d-ec17-ae21-235fdca40c45?t=1622786288358&version=1.0": {
         "url": "https://burp.regione.puglia.it/documents/20135/784664/REGOLAMENTO%2BREGIONALE%2B9%2Bdicembre%2B2013%2C%2Bn.%2B26%2B%28id%2B4906507%29.pdf/82bcb1fd-8b6d-ec17-ae21-235fdca40c45?t=1622786288358&version=1.0",
         "checked_at": "2026-10-19T11:12:38.508560+00:00",
@@ -10077,6 +10156,27 @@
           "checked_at": "2026-10-09T13:45:55.260826+00:00",
           "sha256": "46eb86cc43a56f5abe241441ea4a1904faa8de9aa1845bd9b20e55a6524256ae"
         }
+      },
+      "https://www.regione.sicilia.it/system/files/2021-05/DP_n.09_2021_approvazione_NdA.pdf": {
+        "url": "https://www.regione.sicilia.it/system/files/2021-05/DP_n.09_2021_approvazione_NdA.pdf",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.regione.sicilia.it/system/files/2021-05/DP_n.09_2021_approvazione_NdA.pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": "Mon, 31 May 2021 11:13:15 GMT",
+        "body_complete": true,
+        "sample_bytes": 94813,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "7b95de13b1d477508a4c9e6173ba784aa3fbe11d0912af7c9780fa242c094046",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
       },
       "https://www.gazzettaufficiale.it/eli/gu/2023/02/08/32/sg/pdf#page=12": {
         "url": "https://www.gazzettaufficiale.it/eli/gu/2023/02/08/32/sg/pdf#page=12",
@@ -11448,6 +11548,77 @@
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
+      "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art13": {
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art13",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art13",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 95632,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO-LEGGE 31 dicembre 2025, n. 200 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "56502f83fec65d823f5e62e4488b0e7af7e8261da61682a7dfee4a6c35c944ec",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-10T12:19:37.596134+00:00",
+          "sha256": "97a20e1d0407e8840c842197205075974b043b0c764e2e4ec0699a9835874815"
+        }
+      },
+      "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-04-14;39~art7": {
+        "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-04-14;39~art7",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-04-14;39~art7",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 94408,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO-LEGGE 14 aprile 2023, n. 39 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "1307cba7ec29592d8c55fb7f9f2f2d51072b82d4bf23f0f4fa40f7f44aa0414b",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-10T12:19:37.596134+00:00",
+          "sha256": "2c90e9b10f765f75c752d718da30a9221ba0e26114a76cf09612878fc9853f88"
+        }
+      },
+      "https://www.normattiva.it/do/atto/caricaPdf?cdimg=23G0004700100010110001&num=0001&dgu=2023-04-14": {
+        "url": "https://www.normattiva.it/do/atto/caricaPdf?cdimg=23G0004700100010110001&num=0001&dgu=2023-04-14",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/do/atto/caricaPdf?cdimg=23G0004700100010110001&num=0001&dgu=2023-04-14",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 1623703,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "ea92bf2a51c4990ad5208166fe4fd9f7ecb62a66bb059d33aa96b9668084760e",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
       "https://raccoltanormativa.consiglio.regione.toscana.it/class/download_doc.php?ext=pdf&id=0deb3a65-8cc8-11f0-b084-005056959b60": {
         "url": "https://raccoltanormativa.consiglio.regione.toscana.it/class/download_doc.php?ext=pdf&id=0deb3a65-8cc8-11f0-b084-005056959b60",
         "http_status": 200,
@@ -11523,6 +11694,27 @@
         "identity_basis": "HTML title only",
         "technical_state": "available",
         "sha256": "c99fa502151d595b70be988afc7aab9a4f3fe7278004a0d3e186ffee9e072ccc",
+        "variation": "unknown",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.parlamento.it/parlam/leggi/deleghe/06152dl1.htm": {
+        "url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl1.htm",
+        "checked_at": "2026-12-21T13:29:12.092432+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl1.htm",
+        "content_type": "text/html; charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 178350,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Dlgs 152/2006 - Norme in materia ambientale",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "a259e57d8528f54ee04081dff8f13b5d347dce3b37f8e7b375ebc7a242a76187",
         "variation": "unknown",
         "comparison_scope": "complete_bytes"
       }
@@ -14304,7 +14496,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14315,7 +14507,7 @@
             "identity_candidate": "Experience",
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -14351,7 +14543,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14362,7 +14554,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14384,7 +14576,7 @@
             "identity_candidate": "II Ciclo 2016-2021 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14395,7 +14587,7 @@
             "identity_candidate": "III Ciclo 2022-2027 | Autorità di Bacino Distrettuale dell&#039;Appennino Meridionale",
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -14432,7 +14624,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-10T21:17:52.870506+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14576,7 +14768,7 @@
             "identity_candidate": "Disciplina di Piano (PGRA 2021 2027) &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -14587,7 +14779,7 @@
             "identity_candidate": "Piano di Gestione del Rischio Alluvioni 2027-2033 &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -14598,7 +14790,7 @@
             "identity_candidate": "PIANO GESTIONE RISCHIO ALLUVIONI &#8211; AUTORITÀ DI BACINO DISTRETTUALE DELL&#039;APPENNINO SETTENTRIONALE",
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "needs_attention"
           },
           {
@@ -14686,9 +14878,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:55.276817+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -14721,42 +14913,42 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:45:35.116302+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2006-04-14&atto.codiceRedazionale=006G0171",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO LEGISLATIVO 3 aprile 2006, n. 152 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:34.824576+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl1.htm",
-            "available": false,
+            "available": true,
             "expected_pdf": false,
-            "detected_signature": null,
-            "identity_candidate": null,
-            "body_complete": false,
-            "checked_at": null,
-            "stale": true,
-            "technical_state": "not_checked"
+            "detected_signature": "html",
+            "identity_candidate": "Dlgs 152/2006 - Norme in materia ambientale",
+            "body_complete": true,
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl2.htm",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Dlgs 152/2006 - Norme in materia ambientale",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:35.254649+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -14786,31 +14978,31 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-10T12:32:44.158781+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-04-14;39~art7",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO-LEGGE 14 aprile 2023, n. 39 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-10T12:19:37.596134+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art13",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO-LEGGE 31 dicembre 2025, n. 200 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-10T12:19:37.596134+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -14976,11 +15168,11 @@
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO-LEGGE 31 dicembre 2025, n. 200 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-10T12:19:37.596134+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           }
         ]
       },
@@ -17222,14 +17414,14 @@
           },
           {
             "url": "https://www.parlamento.it/parlam/leggi/deleghe/06152dl1.htm",
-            "available": false,
+            "available": true,
             "expected_pdf": false,
-            "detected_signature": null,
-            "identity_candidate": null,
-            "body_complete": false,
-            "checked_at": null,
-            "stale": true,
-            "technical_state": "not_checked"
+            "detected_signature": "html",
+            "identity_candidate": "Dlgs 152/2006 - Norme in materia ambientale",
+            "body_complete": true,
+            "checked_at": "2026-12-21T13:29:12.092432+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.protezionecivile.gov.it/static/ef607bf684989575e3d49def66060408/dlgs1121998.pdf",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T15:32:11Z",
+  "checked_at": "2026-12-21T22:39:47Z",
   "national": {
     "state": "completato",
     "last_completed_at": "2026-12-21T16:30:12+01:00",
@@ -674,5 +674,5 @@
     }
   ],
   "has_errors": true,
-  "repository_sha": "65419f79c2937a273db6e43bbbba054249a48f6d"
+  "repository_sha": "6fcd3d34a073989283cc4b3487814aac21037e1b"
 }

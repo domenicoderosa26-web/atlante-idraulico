@@ -1,9 +1,9 @@
 {
-  "last_successful_end": "2026-12-20T12:24:35Z",
-  "interval_start": "2026-12-19T12:16:29Z",
+  "last_successful_end": "2026-12-21T15:30:12Z",
+  "interval_start": "2026-12-20T12:24:35Z",
   "phase": "pubblicato",
-  "run_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/50624742539",
-  "publication_verified_at": "2026-12-20T12:25:50Z",
+  "run_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/50834533095",
+  "publication_verified_at": "2026-12-21T15:31:35Z",
   "national_sha256": "33c90892d5466f49e4c84d5218e89bda95b97c9ffad5c24afcd6deed834daf28",
-  "status_sha256": "b496fbe667dbf83896ee5b3b0f861e53519a54785610dd993972d206b73f9115"
+  "status_sha256": "2d64913009618e82a25b8b07d03b365359269387e44ad8c60b111d23762705a4"
 }

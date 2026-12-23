@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T20:53:00Z",
+  "checked_at": "2026-12-23T14:01:08Z",
   "national": {
-    "state": "completato",
-    "last_completed_at": "2026-12-22T15:08:02+01:00",
-    "expected_date": "2026-12-22",
+    "state": "non_allineato",
+    "last_completed_at": "2026-12-23T14:54:04+01:00",
+    "expected_date": "2026-12-23",
     "deadline_local": "16:00 Europe/Rome",
     "checkpoint_end": "2026-12-22T14:08:02Z",
-    "checkpoint_consistent": true,
+    "checkpoint_consistent": false,
     "latest_run": {
-      "id": 51077827998,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/51077827998",
+      "id": 51349012129,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/51349012129",
       "event": "schedule",
       "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-22T14:07:45Z",
-      "updated_at": "2026-12-22T14:09:51Z"
+      "conclusion": "failure",
+      "created_at": "2026-12-23T13:53:50Z",
+      "updated_at": "2026-12-23T13:58:49Z"
     },
     "scope": {
       "monitored_ids": [
@@ -49,7 +49,7 @@
     "public_files_match": {
       "data.json": true,
       "national.json": true,
-      "update-status.json": true
+      "update-status.json": false
     },
     "jobs": [
       {
@@ -60,12 +60,12 @@
       {
         "name": "deploy",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "failure"
       },
       {
         "name": "finalize",
         "status": "completed",
-        "conclusion": "success"
+        "conclusion": "skipped"
       }
     ],
     "api_step_executed": true
@@ -151,18 +151,38 @@
   },
   "anomalies": [
     {
+      "code": "NATIONAL_CHECKPOINT",
+      "severity": "error",
+      "message": "Stato completato e checkpoint interno non corrispondono.",
+      "evidence": "update-status.json / normattiva-state:checkpoint.json",
+      "event_id": "31ce44f116834add26da9cf2"
+    },
+    {
+      "code": "PUBLIC_DIVERGENCE",
+      "severity": "error",
+      "message": "I file pubblici non corrispondono alla base del repository verificata.",
+      "evidence": {
+        "data.json": true,
+        "national.json": true,
+        "update-status.json": false
+      },
+      "event_id": "e339de5ca9755e5865483391"
+    },
+    {
+      "code": "NATIONAL_RECEIPT",
+      "severity": "error",
+      "message": "I file del repository divergono dalla ricevuta interna.",
+      "evidence": [
+        "Hash dello stato diverso dalla ricevuta tecnica"
+      ],
+      "event_id": "faceb57788b228ff0e018e22"
+    },
+    {
       "code": "TERRITORIAL_PARZIALE",
       "severity": "warning",
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
-    },
-    {
-      "code": "TERRITORIAL_MISSING",
-      "severity": "error",
-      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
-      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
-      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -671,8 +691,38 @@
       "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
       "event_id": "374b95f8b4de9988856a0a54",
       "recorded_at": "2026-12-10T22:53:36Z"
+    },
+    {
+      "code": "NATIONAL_CHECKPOINT",
+      "severity": "error",
+      "message": "Stato completato e checkpoint interno non corrispondono.",
+      "evidence": "update-status.json / normattiva-state:checkpoint.json",
+      "event_id": "31ce44f116834add26da9cf2",
+      "recorded_at": "2026-12-23T14:01:08Z"
+    },
+    {
+      "code": "PUBLIC_DIVERGENCE",
+      "severity": "error",
+      "message": "I file pubblici non corrispondono alla base del repository verificata.",
+      "evidence": {
+        "data.json": true,
+        "national.json": true,
+        "update-status.json": false
+      },
+      "event_id": "e339de5ca9755e5865483391",
+      "recorded_at": "2026-12-23T14:01:08Z"
+    },
+    {
+      "code": "NATIONAL_RECEIPT",
+      "severity": "error",
+      "message": "I file del repository divergono dalla ricevuta interna.",
+      "evidence": [
+        "Hash dello stato diverso dalla ricevuta tecnica"
+      ],
+      "event_id": "faceb57788b228ff0e018e22",
+      "recorded_at": "2026-12-23T14:01:08Z"
     }
   ],
   "has_errors": true,
-  "repository_sha": "45febccbd33155e10500cf272dc2ee0cc392e886"
+  "repository_sha": "94f44199f6babbf26d7b062f28655a4a6f190c04"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T14:01:08Z",
+  "checked_at": "2026-12-23T20:45:50Z",
   "national": {
     "state": "non_allineato",
     "last_completed_at": "2026-12-23T14:54:04+01:00",
@@ -49,7 +49,7 @@
     "public_files_match": {
       "data.json": true,
       "national.json": true,
-      "update-status.json": false
+      "update-status.json": true
     },
     "jobs": [
       {
@@ -158,17 +158,6 @@
       "event_id": "31ce44f116834add26da9cf2"
     },
     {
-      "code": "PUBLIC_DIVERGENCE",
-      "severity": "error",
-      "message": "I file pubblici non corrispondono alla base del repository verificata.",
-      "evidence": {
-        "data.json": true,
-        "national.json": true,
-        "update-status.json": false
-      },
-      "event_id": "e339de5ca9755e5865483391"
-    },
-    {
       "code": "NATIONAL_RECEIPT",
       "severity": "error",
       "message": "I file del repository divergono dalla ricevuta interna.",
@@ -183,6 +172,13 @@
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
+    },
+    {
+      "code": "TERRITORIAL_MISSING",
+      "severity": "error",
+      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
+      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
+      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -724,5 +720,5 @@
     }
   ],
   "has_errors": true,
-  "repository_sha": "94f44199f6babbf26d7b062f28655a4a6f190c04"
+  "repository_sha": "7dce537fcd402e6897a7d765a8fea07b9370a8e2"
 }

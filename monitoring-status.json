@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T20:45:50Z",
+  "checked_at": "2026-12-24T14:00:19Z",
   "national": {
-    "state": "non_allineato",
-    "last_completed_at": "2026-12-23T14:54:04+01:00",
-    "expected_date": "2026-12-23",
+    "state": "completato",
+    "last_completed_at": "2026-12-24T14:57:56+01:00",
+    "expected_date": "2026-12-24",
     "deadline_local": "16:00 Europe/Rome",
-    "checkpoint_end": "2026-12-22T14:08:02Z",
-    "checkpoint_consistent": false,
+    "checkpoint_end": "2026-12-24T13:57:56Z",
+    "checkpoint_consistent": true,
     "latest_run": {
-      "id": 51349012129,
-      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/51349012129",
+      "id": 51599534965,
+      "html_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/51599534965",
       "event": "schedule",
       "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-23T13:53:50Z",
-      "updated_at": "2026-12-23T13:58:49Z"
+      "conclusion": "success",
+      "created_at": "2026-12-24T13:57:28Z",
+      "updated_at": "2026-12-24T14:00:04Z"
     },
     "scope": {
       "monitored_ids": [
@@ -60,12 +60,12 @@
       {
         "name": "deploy",
         "status": "completed",
-        "conclusion": "failure"
+        "conclusion": "success"
       },
       {
         "name": "finalize",
         "status": "completed",
-        "conclusion": "skipped"
+        "conclusion": "success"
       }
     ],
     "api_step_executed": true
@@ -151,34 +151,11 @@
   },
   "anomalies": [
     {
-      "code": "NATIONAL_CHECKPOINT",
-      "severity": "error",
-      "message": "Stato completato e checkpoint interno non corrispondono.",
-      "evidence": "update-status.json / normattiva-state:checkpoint.json",
-      "event_id": "31ce44f116834add26da9cf2"
-    },
-    {
-      "code": "NATIONAL_RECEIPT",
-      "severity": "error",
-      "message": "I file del repository divergono dalla ricevuta interna.",
-      "evidence": [
-        "Hash dello stato diverso dalla ricevuta tecnica"
-      ],
-      "event_id": "faceb57788b228ff0e018e22"
-    },
-    {
       "code": "TERRITORIAL_PARZIALE",
       "severity": "warning",
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
-    },
-    {
-      "code": "TERRITORIAL_MISSING",
-      "severity": "error",
-      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
-      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
-      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -719,6 +696,6 @@
       "recorded_at": "2026-12-23T14:01:08Z"
     }
   ],
-  "has_errors": true,
-  "repository_sha": "7dce537fcd402e6897a7d765a8fea07b9370a8e2"
+  "has_errors": false,
+  "repository_sha": "b408f45e95f8f7a9997b858430a88c24bba53fe7"
 }

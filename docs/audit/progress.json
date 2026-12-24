@@ -8847,9 +8847,9 @@
     "notice": "Controllo tecnico: identità candidata, disponibilità e variazioni non attestano contenuto, vigenza o abrogazione.",
     "source_queue": "docs/audit/2026-10-10/completamento/attivita-residue.json",
     "selected": [
-      "dist-sici",
-      "dl152",
-      "dl39-riuso-2023"
+      "dm185",
+      "dmattr2014",
+      "dpr495"
     ],
     "requests": 8,
     "tasks": {
@@ -9072,6 +9072,14 @@
       "dl39-riuso-2023": {
         "task_version": "562e87cb07aec5c3b9013de5c8750f64f8e5df79db776e09dcc973b45f320597",
         "prepared_at": "2026-12-21T13:29:12.092432+00:00"
+      },
+      "dm185": {
+        "task_version": "53929a4e7c2415559636cf454c4032cc390c3aabde58c24e4fa60920715e1671",
+        "prepared_at": "2026-12-24T12:46:21.024580+00:00"
+      },
+      "dmattr2014": {
+        "task_version": "398be3f17c123355f18e1eaefbfa068abff0787bc23d81c6f0f1738167a85b74",
+        "prepared_at": "2026-12-24T12:46:21.024580+00:00"
       }
     },
     "seed_receipts": "docs/audit/2026-10-10/completamento/ricevute-accesso.json",
@@ -10199,6 +10207,48 @@
         "variation": "same",
         "comparison_scope": "prefix_only"
       },
+      "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=14A03304&atto.dataPubblicazioneGazzetta=2014-04-28&tipoSerie=serie_generale&tipoVigenza=originario": {
+        "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=14A03304&atto.dataPubblicazioneGazzetta=2014-04-28&tipoSerie=serie_generale&tipoVigenza=originario",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=14A03304&atto.dataPubblicazioneGazzetta=2014-04-28&tipoSerie=serie_generale&tipoVigenza=originario",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 14201,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "*** ATTO COMPLETO ***",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "22d16b8b021c640649b0f3777384e4d4c20d0556f58be872390eff870c49fcc1",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/2014/04/28/97/sg/pdf": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2014/04/28/97/sg/pdf",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/2014/04/28/97/sg/pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "4db83ebf2fa338a381cc9cca56d7767889360c96d242f83a324b479dd435eb7d",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
       "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario": {
         "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=25A06516&atto.dataPubblicazioneGazzetta=2025-12-03&tipoSerie=serie_generale&tipoVigenza=originario",
         "checked_at": "2026-11-05T13:28:14.955212+00:00",
@@ -10552,6 +10602,81 @@
         "http_status": 500,
         "error": "HTTP Error 500: Internal Server Error",
         "technical_state": "needs_attention"
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/1992/12/28/303/so/134/sg/pdf": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1992/12/28/303/so/134/sg/pdf",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/1992/12/28/303/so/134/sg/pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "b6bdc939aa9f6b60e749daa3b5f16ae250e54bafe62a1b2da7183d9c0f7ea9f9",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
+      },
+      "https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=8&art.flagTipoArticolo=0&art.codiceRedazionale=092G0531&art.idArticolo=68&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-12-28&art.progressivo=0&": {
+        "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=8&art.flagTipoArticolo=0&art.codiceRedazionale=092G0531&art.idArticolo=68&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-12-28&art.progressivo=0&",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 500,
+        "error": "HTTP Error 500: Internal Server Error",
+        "technical_state": "needs_attention"
+      },
+      "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210": {
+        "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 77992,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "DECRETO 12 giugno 2003, n. 185 - Normattiva",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "82db1a61dac431601d28fb1b792bbe6fea0bdaa0b36a2948ca2f4598e27ff822",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-09T13:46:03.521834+00:00",
+          "sha256": "46e4899ffb621f3df8030a552a0c70d2e4db6a8df17a58458a60460178689be8"
+        }
+      },
+      "https://www.gazzettaufficiale.it/eli/gu/2003/07/23/169/sg/pdf": {
+        "url": "https://www.gazzettaufficiale.it/eli/gu/2003/07/23/169/sg/pdf",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.gazzettaufficiale.it/eli/gu/2003/07/23/169/sg/pdf",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": false,
+        "sample_bytes": 2000000,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "partial_pdf",
+        "sample_sha256": "cf17a99e385eccbe075cd238ef6000090aa29d5ee00e2d5152bb21cde1e153bf",
+        "variation": "same",
+        "comparison_scope": "prefix_only"
       },
       "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1765": {
         "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1765",
@@ -11545,6 +11670,52 @@
         "identity_basis": "PDF signature only",
         "technical_state": "available",
         "sha256": "a3c5030ec576d49fcc65392b539b3216302ee20d88e8b92a8dfd7af4fac2ad19",
+        "variation": "same",
+        "comparison_scope": "complete_bytes"
+      },
+      "https://www.normattiva.it/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210": {
+        "url": "https://www.normattiva.it/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
+        "content_type": "text/html;charset=UTF-8",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 32286,
+        "content_signature": "html",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": "Normattiva - Errore",
+        "identity_basis": "HTML title only",
+        "technical_state": "available",
+        "sha256": "2482a7fd9d632afd878880d68773fc8a4a08fa2c83cfe74d1eb563ef06540575",
+        "variation": "different",
+        "comparison_scope": "complete_bytes",
+        "previous_observation": {
+          "checked_at": "2026-10-10T12:19:37.595137+00:00",
+          "sha256": "f5050e281248422553c797ae5292f8b50deedfbf3c091fde4947f12297b422ad"
+        }
+      },
+      "https://www.normattiva.it/do/atto/caricaPdf?cdimg=v003G02100010001011000102&num=0001&dgu=2003-07-23": {
+        "url": "https://www.normattiva.it/do/atto/caricaPdf?cdimg=v003G02100010001011000102&num=0001&dgu=2003-07-23",
+        "checked_at": "2026-12-24T12:46:21.024580+00:00",
+        "semantic_verification": "not_performed_by_access_check",
+        "http_status": 200,
+        "final_url": "https://www.normattiva.it/do/atto/caricaPdf?cdimg=v003G02100010001011000102&num=0001&dgu=2003-07-23",
+        "content_type": "application/pdf",
+        "etag": null,
+        "last_modified": null,
+        "body_complete": true,
+        "sample_bytes": 94887,
+        "content_signature": "pdf",
+        "empty_response": false,
+        "access_challenge": false,
+        "identity_candidate": null,
+        "identity_basis": "PDF signature only",
+        "technical_state": "available",
+        "sha256": "d7bfe77b5b1a3da46c1e1133c8277704660dab6062a5cc8f8d0fc6e56de3cef5",
         "variation": "same",
         "comparison_scope": "complete_bytes"
       },
@@ -14635,7 +14806,7 @@
             "identity_candidate": "Piano di Gestione del Rischio alluvioni 2021-2027 &#8211; Piano Alluvioni del Bacino del Po",
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14646,7 +14817,7 @@
             "identity_candidate": "Il Piano di Gestione Rischio Alluvioni 2021 &#8211; Piano Alluvioni del Bacino del Po",
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14657,7 +14828,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14668,7 +14839,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           },
           {
@@ -14679,7 +14850,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -14711,7 +14882,7 @@
             "identity_candidate": "Piano di gestione del rischio alluvioni (P.G.R.A.) - Autorità di Bacino della Sardegna",
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14722,7 +14893,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14733,7 +14904,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]
@@ -14801,7 +14972,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14812,7 +14983,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           }
         ]
@@ -14846,7 +15017,7 @@
             "identity_candidate": null,
             "body_complete": false,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "partial_pdf"
           },
           {
@@ -14857,7 +15028,7 @@
             "identity_candidate": "PAI - NORMATIVA | Regione Siciliana",
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -14868,7 +15039,7 @@
             "identity_candidate": "PAI - Piano stralcio di bacino per l&#039;Assetto Idrogeologico | Regione Siciliana",
             "body_complete": true,
             "checked_at": "2026-12-17T11:53:54.157274+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           },
           {
@@ -15126,20 +15297,20 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:03.588960+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "DECRETO 12 giugno 2003, n. 185 - Normattiva",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:46:03.521834+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/do/atto/caricaPdf?cdimg=v003G02100010001011000102&num=0001&dgu=2003-07-23",
@@ -15148,20 +15319,20 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": true,
-            "checked_at": "2026-10-10T12:19:37.595137+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/esporta/attoCompleto?atto.dataPubblicazioneGazzetta=2003-07-23&atto.codiceRedazionale=003G0210",
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "Normattiva - Errore",
             "body_complete": true,
-            "checked_at": "2026-10-10T12:19:37.595137+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-12-31;200~art13",
@@ -15199,11 +15370,11 @@
             "available": true,
             "expected_pdf": false,
             "detected_signature": "html",
-            "identity_candidate": null,
+            "identity_candidate": "*** ATTO COMPLETO ***",
             "body_complete": true,
-            "checked_at": "2026-10-09T13:45:56.692510+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "available"
           },
           {
             "url": "https://www.gazzettaufficiale.it/eli/gu/2014/04/28/97/sg/pdf",
@@ -15212,9 +15383,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:45:56.842111+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           }
         ]
       },
@@ -15252,9 +15423,9 @@
             "detected_signature": "pdf",
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:02.728226+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "partial_pdf"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=8&art.flagTipoArticolo=0&art.codiceRedazionale=092G0531&art.idArticolo=68&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-12-28&art.progressivo=0&",
@@ -15263,9 +15434,9 @@
             "detected_signature": null,
             "identity_candidate": null,
             "body_complete": false,
-            "checked_at": "2026-10-09T13:46:03.306885+00:00",
-            "stale": true,
-            "technical_state": "legacy_receipt"
+            "checked_at": "2026-12-24T12:46:21.024580+00:00",
+            "stale": false,
+            "technical_state": "needs_attention"
           },
           {
             "url": "https://www.normattiva.it/atto/caricaArticolo?art.versione=1&art.idGruppo=8&art.flagTipoArticolo=0&art.codiceRedazionale=092G0531&art.idArticolo=70&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=1992-12-28&art.progressivo=0&",
@@ -17222,7 +17393,7 @@
             "identity_candidate": null,
             "body_complete": true,
             "checked_at": "2026-12-14T23:19:19.540746+00:00",
-            "stale": false,
+            "stale": true,
             "technical_state": "available"
           }
         ]

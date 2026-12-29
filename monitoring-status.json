@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T16:48:04Z",
+  "checked_at": "2026-12-29T00:13:41Z",
   "national": {
-    "state": "completato",
+    "state": "in_attesa",
     "last_completed_at": "2026-12-28T17:46:00+01:00",
-    "expected_date": "2026-12-28",
+    "expected_date": "2026-12-29",
     "deadline_local": "16:00 Europe/Rome",
     "checkpoint_end": "2026-12-28T16:46:00Z",
     "checkpoint_consistent": true,
@@ -156,13 +156,6 @@
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
       "evidence": "data.json:runs[0]",
       "event_id": "95bc45ebb36c6e2a5edf7391"
-    },
-    {
-      "code": "TERRITORIAL_MISSING",
-      "severity": "error",
-      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
-      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
-      "event_id": "374b95f8b4de9988856a0a54"
     }
   ],
   "events": [
@@ -703,6 +696,6 @@
       "recorded_at": "2026-12-23T14:01:08Z"
     }
   ],
-  "has_errors": true,
-  "repository_sha": "ad4a1e19432ac05cf182ce3a5065477c99572368"
+  "has_errors": false,
+  "repository_sha": "436350c98b37c529298e104a94d46082a89109d8"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T09:10:51Z",
+  "checked_at": "2027-01-01T09:12:59Z",
   "national": {
     "state": "in_attesa",
     "last_completed_at": "2026-12-31T15:36:50+01:00",
@@ -107,10 +107,10 @@
       "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/bb60586ec8995cb96147fbc3fb5463abebcddbb5",
       "verified_at": "2027-01-01T10:08:40+01:00",
       "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
-      "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/53117258057",
+      "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/53117529258",
       "verification": {
         "outcome": "success",
-        "deployed_head_sha": "bb60586ec8995cb96147fbc3fb5463abebcddbb5",
+        "deployed_head_sha": "0780374ca545b6f247ac4c6cd04b520fa00ab491",
         "data": {
           "updatedAt": "2027-01-01",
           "records": 144,
@@ -680,5 +680,5 @@
     }
   ],
   "has_errors": false,
-  "repository_sha": "6a2358ef112ebbc0c9c87514c27db4ff3a929591"
+  "repository_sha": "379773b99f3c50d57dbf9c38eabd4b865c040fd8"
 }

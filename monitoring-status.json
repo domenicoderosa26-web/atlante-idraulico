@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T21:26:28Z",
+  "checked_at": "2027-01-01T09:08:42Z",
   "national": {
-    "state": "completato",
+    "state": "in_attesa",
     "last_completed_at": "2026-12-31T15:36:50+01:00",
-    "expected_date": "2026-12-31",
+    "expected_date": "2027-01-01",
     "deadline_local": "16:00 Europe/Rome",
     "checkpoint_end": "2026-12-31T14:36:50Z",
     "checkpoint_consistent": true,
@@ -72,78 +72,37 @@
   },
   "territorial": {
     "state": "parziale",
-    "date": "2026-12-09",
-    "evidence": "data.json:runs[0]",
-    "summary": "Censiti il D.S. AUBAC 212/2026 per Paglia, Chiani e affluenti, lo studio idraulico Sardegna 219/2026 sul Torrente Leni, la modifica PZP valanghe di Racines 1033/2026 e il quadro coordinato delle sei modifiche PAI idrauliche pugliesi 909–914/2026. Due ulteriori modifiche PZP di Bolzano restano candidate perché l’oggetto non consente di distinguere la componente idraulica da quella gravitativa. Il ciclo non è esaustivo.",
+    "date": "2027-01-01",
+    "evidence": "data.json:runs[59]",
+    "summary": "Verifica mirata di Sardegna, Sicilia e AUBAC; individuati nuovi atti PAI pubblicati o adottati. Non è una ricognizione esaustiva.",
     "sources_checked": [
-      "centr-pai-paglia-chiani-212-2026",
-      "sar-serramanna-leni-219-2026",
-      "bz-racines-pzp-1033-2026",
-      "merid-pai-puglia-909-914-2026",
-      "dist-po",
-      "dist-sett",
-      "dist-merid",
-      "dist-sard",
-      "dist-sici",
-      "bz23"
+      "Autorità di bacino Sardegna: determine 239, 240, 246 e pagina determine",
+      "Autorità di bacino Sicilia: D.S.G. 1423/2026 e raccolta PAI 2026",
+      "AUBAC: raccolta decreti 2026 e notizia D.S. 212/2026"
     ],
     "source_urls": [
-      "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
-      "https://cloud.urbi.it/urbi/progs/urp/ur2DE001.sto?DB_NAME=n1202633&IdDelibere=3486&StwEvent=101",
-      "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti",
       "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
-      "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-219-prot-n-14003-del-18-11-2026/",
-      "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_11_18_det.219_prot.14003_serramanna.pdf",
-      "https://buras.regione.sardegna.it/bollettino/59398/parte/59595/inserzione/63614?summary=AVVISI_E_COMUNICATI",
-      "https://api.integrations.services.siag.it/delibere/v1/delibere?rows=100&page=1&onlyLastSession=true&from=2021-01-01&orderBy=number%7Cdesc",
-      "https://giunta-provinciale.provincia.bz.it/it/delibere",
-      "https://www.distrettoappenninomeridionale.it/piano-stralcio-assetto-idrogeologico-rischio-idraulico/uom-regionale-puglia-e-interregionale-ofanto/",
-      "https://www.distrettoappenninomeridionale.it/modifiche-e-varianti-al-piano-assetto-idrogeologico/registro-pubblicazioni-ds-2026-Puglia/",
-      "https://pai.adbpo.it/varianti-in-corso-2/",
-      "https://geodataserver.appenninosettentrionale.it/arcgis/rest/services/Pericolosita_Alluvione/mappa_variante_pericolosita2026/MapServer/0",
-      "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/pai-anno-2026",
-      "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/presidenza-regione/autorita-bacino-distretto-idrografico-sicilia/anno-2026-proposte-aggiornamento-pai-adottati-dsg"
+      "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+      "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+      "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+      "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+      "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+      "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti"
     ],
-    "territories": [
-      "Appennino Centrale: raccolta ufficiale decreti di pianificazione, dettaglio D.S. 212/2026 e notizia istituzionale",
-      "Sardegna: determinazioni del Segretario generale, Determinazione 219/2026 e BURAS 62/2026",
-      "Provincia autonoma di Bolzano: sedute del 27 novembre e 4 dicembre 2026",
-      "Appennino Meridionale: quadro PAI idraulico UoM Puglia e Ofanto e registro pubblicazioni Puglia 2026",
-      "Distretto del Po: pagina varianti PAI in corso",
-      "Appennino Settentrionale: servizio ufficiale variante PGRA 2026",
-      "Sicilia: raccolte ufficiali PAI approvati e proposte adottate 2026"
-    ],
+    "territories": [],
     "errors": [
-      "Bolzano: il download dei PDF delle D.G.P. 1032, 1033 e 1053 ha restituito 503/timeout; per la 1033 è pubblicato soltanto quanto attestato dall’oggetto ufficiale.",
-      "Bolzano: le D.G.P. 1032 e 1053 restano candidate non pubblicate perché l’oggetto non distingue la componente idraulica da frane/valanghe.",
-      "AUBAC: il PDF D.S. 212/2026 e le cartografie sono raggiungibili dal dettaglio ufficiale ma non sono stati estratti integralmente; i tre avvisi regionali non sono stati letti.",
-      "Appennino Meridionale: i D.S. 909–914/2026 e i relativi BURP non sono stati acquisiti; pubblicato solo il quadro coordinato attestato dalla pagina istituzionale."
+      "Non verificati in questa esecuzione tutti i distretti, le fonti provinciali/comunali, i gestori e i documenti tecnici; i PDF e gli elaborati delle nuove schede non sono stati letti integralmente.",
+      "La verifica di atti successivi e dell'efficacia completa è parziale per il D.S.G. 1423/2026, progetto adottato."
     ],
     "publication": {
-      "outcome": "pubblicato",
+      "outcome": "in_attesa",
       "last_valid_result": "published_github_pages",
       "publication_history": [
         {
           "outcome": "in_attesa",
           "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
         }
-      ],
-      "commit_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-      "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-      "verified_at": "2026-12-09T10:15:49+01:00",
-      "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
-      "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48268618694",
-      "verification": {
-        "outcome": "success",
-        "deployed_head_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-        "data": {
-          "updatedAt": "2026-12-09",
-          "records": 140,
-          "run_id": "local-territorial-20261209-100308",
-          "outcome": "parziale"
-        },
-        "site_loading": "Edizione 09/12/2026 caricata con 140 schede (52 atti e riferimenti tecnici, 88 piani, raccolte e procedure) e 14 argomenti canonici ordinati A–Z. Le quattro nuove schede sono visibili. Il data.json pubblico coincide byte per byte con il blob del commit atteso e il deployment Pages 48268618694 è riuscito. Il commit concorrente di supervisione 5a04cc0 non ha modificato data.json."
-      }
+      ]
     },
     "external_execution_verified": false,
     "legacy_completion_marker": "2026-09-25",
@@ -154,15 +113,8 @@
       "code": "TERRITORIAL_PARZIALE",
       "severity": "warning",
       "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
-      "evidence": "data.json:runs[0]",
-      "event_id": "95bc45ebb36c6e2a5edf7391"
-    },
-    {
-      "code": "TERRITORIAL_MISSING",
-      "severity": "error",
-      "message": "Nessuna ricognizione territoriale documentata oggi entro la finestra delle 16:00.",
-      "evidence": "data.json:runs; esecutore esterno non interrogabile da questo workflow",
-      "event_id": "374b95f8b4de9988856a0a54"
+      "evidence": "data.json:runs[59]",
+      "event_id": "abcbde70c319470214372baf"
     }
   ],
   "events": [
@@ -701,8 +653,16 @@
       ],
       "event_id": "faceb57788b228ff0e018e22",
       "recorded_at": "2026-12-23T14:01:08Z"
+    },
+    {
+      "code": "TERRITORIAL_PARZIALE",
+      "severity": "warning",
+      "message": "Il controllo territoriale è parziale; la ricognizione non certifica tutte le fonti.",
+      "evidence": "data.json:runs[59]",
+      "event_id": "abcbde70c319470214372baf",
+      "recorded_at": "2027-01-01T09:08:42Z"
     }
   ],
-  "has_errors": true,
-  "repository_sha": "dfe9f7abccbfd79532f3b782585b1facba250e83"
+  "has_errors": false,
+  "repository_sha": "bb60586ec8995cb96147fbc3fb5463abebcddbb5"
 }

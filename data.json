@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2027-01-01",
   "scope": "Catalogo selettivo con controllo mirato dei CAM e della disciplina delle acque di prima pioggia per tutte le regioni. La verifica locale e autorizzativa resta necessaria.",
   "automation": {
     "enabled": true,
@@ -17154,6 +17154,382 @@
           "note": "Oggetto e art. 1 qualificano espressamente l’aggiornamento come geomorfologico e individuano tre dissesti; la tassonomia Sicilia distingue questa componente dal PAI-frane generico e non è documentata una componente idraulica autonoma."
         }
       ]
+    },
+    {
+      "id": "sic-pai-acate-1423-2026",
+      "ref": "D.S.G. Sicilia 1423/2026",
+      "title": "Adozione aggiornamento PAI idraulico · Acate",
+      "level": "Regionale",
+      "regions": [
+        "Sicilia"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-12-29",
+      "url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+      "documents": [
+        {
+          "url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+          "label": "D.S.G. Sicilia 1423/2026 · scheda ufficiale",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2027-01-01"
+        }
+      ],
+      "summary": "Adozione del progetto di aggiornamento PAI idraulico per il bacino Acate-Dirillo (078) e l'area Acate-Ippari (079), Comune di Acate (RG), CTR 644140.",
+      "focus": [
+        "Consultare integralmente l'atto e gli elaborati richiamati",
+        "Verificare gli effetti territoriali e gli eventuali atti successivi"
+      ],
+      "kind": "Variante PAI",
+      "status": "Progetto adottato il 29 dicembre 2026; efficacia e approvazione definitiva da verificare",
+      "source_kind": "Autorità di bacino",
+      "note": "Scheda basata sulle pagine istituzionali e sul collegamento al documento ufficiale; la verifica è limitata al perimetro dichiarato.",
+      "checked": "2027-01-01",
+      "relations": [
+        {
+          "type": "Quadro PAI/PGRA regionale",
+          "id": "dist-sici"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "text": "Scheda creata dopo verifica della fonte istituzionale e del documento diretto; restano da riesaminare integralmente elaborati e successive modifiche."
+        }
+      ],
+      "document_url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+      "document_label": "D.S.G. Sicilia 1423/2026 · scheda ufficiale",
+      "document_note": "Documento diretto istituzionale collegato alla scheda; elaborati tecnici non riesaminati integralmente.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+          "note": "Oggetto espressamente idraulico."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2027-01-01",
+        "scope": "Identità, data, oggetto e territorio; non testo integrale, elaborati, approvazione definitiva o G.U.R.S.",
+        "outcome": "partial",
+        "legal_state": "adopted",
+        "source_urls": [
+          "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63"
+        ],
+        "claims": [
+          {
+            "aspect": "identity",
+            "source_url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+            "locator": "elenco decreti, riga D.S.G. 1423",
+            "finding": "La Regione Siciliana identifica il D.S.G. n. 1423 del 29 dicembre 2026."
+          },
+          {
+            "aspect": "approval",
+            "source_url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+            "locator": "oggetto della riga D.S.G. 1423",
+            "finding": "L'atto adotta il progetto di aggiornamento PAI per gli aspetti idraulici del Comune di Acate nei bacini 078 e 079, CTR 644140."
+          },
+          {
+            "aspect": "topics",
+            "source_url": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+            "locator": "oggetto della riga D.S.G. 1423",
+            "finding": "La materia sostanziale è idraulica; non è documentata una componente geomorfologica autonoma."
+          }
+        ],
+        "limitations": [
+          "Non letti integralmente tutti gli elaborati tecnici e non verificata l'assenza di atti successivi."
+        ],
+        "pending": [
+          "Acquisire decreto integrale, elaborati CTR e pubblicazione G.U.R.S."
+        ],
+        "record_version": "baaeb42cf4659d19cd7fb78f22ae746284acedfd2d3162d80eba9e23b4e463d1"
+      }
+    },
+    {
+      "id": "sar-pai-samassi-240-2026",
+      "ref": "Det. SG Sardegna 240/2026",
+      "title": "Variante puntuale PAI · Samassi",
+      "level": "Regionale",
+      "regions": [
+        "Sardegna"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio frane",
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-12-09",
+      "url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+      "documents": [
+        {
+          "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_09_det.240_prot.14991_samassi.pdf",
+          "label": "Det. SG Sardegna 240/2026 · PDF ufficiale",
+          "format": "pdf",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2027-01-01"
+        }
+      ],
+      "summary": "Approvazione della variante puntuale al PAI per la pericolosità idraulica e da frana dell'intero territorio comunale di Samassi.",
+      "focus": [
+        "Consultare integralmente l'atto e gli elaborati richiamati",
+        "Verificare gli effetti territoriali e gli eventuali atti successivi"
+      ],
+      "kind": "Variante PAI",
+      "status": "In vigore · pubblicata BURAS il 17 dicembre 2026",
+      "source_kind": "Autorità di bacino",
+      "note": "Scheda basata sulle pagine istituzionali e sul collegamento al documento ufficiale; la verifica è limitata al perimetro dichiarato.",
+      "checked": "2027-01-01",
+      "relations": [
+        {
+          "type": "Quadro PAI/PGRA regionale",
+          "id": "dist-sard"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "text": "Scheda creata dopo verifica della fonte istituzionale e del documento diretto; restano da riesaminare integralmente elaborati e successive modifiche."
+        }
+      ],
+      "document_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_09_det.240_prot.14991_samassi.pdf",
+      "document_label": "Det. SG Sardegna 240/2026 · PDF ufficiale",
+      "document_note": "Documento diretto istituzionale collegato alla scheda; elaborati tecnici non riesaminati integralmente.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+          "note": "Componente idraulica esplicita."
+        },
+        {
+          "category": "pai-frane",
+          "source": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+          "note": "La fonte ufficiale indica anche la componente da frana."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2027-01-01",
+        "scope": "Identità, oggetto, approvazione, stato e pubblicazione BURAS; non elaborati integrali",
+        "outcome": "partial",
+        "legal_state": "in_force",
+        "source_urls": [
+          "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+          "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/"
+        ],
+        "claims": [
+          {
+            "aspect": "approval",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+            "locator": "titolo e stato della scheda",
+            "finding": "La determinazione n. 240 del 9 dicembre 2026 approva la variante PAI idraulica e da frana di Samassi."
+          },
+          {
+            "aspect": "effectiveness",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+            "locator": "stato e pubblicazione BURAS",
+            "finding": "La pagina indica stato In vigore e pubblicazione BURAS il 17 dicembre 2026."
+          },
+          {
+            "aspect": "topics",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+            "locator": "oggetto",
+            "finding": "Sono esplicitate entrambe le componenti idraulica e da frana."
+          }
+        ],
+        "limitations": [
+          "Non letti integralmente tutti gli elaborati tecnici e non verificata l'assenza di atti successivi."
+        ],
+        "pending": [
+          "Acquisire gli elaborati e verificare aggiornamenti successivi."
+        ],
+        "record_version": "67c6546e0b9e8186251d6f98c8d63bbafc635a4492edb60effcaadf37febfe13"
+      }
+    },
+    {
+      "id": "sar-pai-orosei-246-2026",
+      "ref": "Det. SG Sardegna 246/2026",
+      "title": "Variante PAI idraulica · Orosei",
+      "level": "Regionale",
+      "regions": [
+        "Sardegna"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-12-11",
+      "url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+      "documents": [
+        {
+          "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_11_det.246_prot.15128_orosei.pdf",
+          "label": "Det. SG Sardegna 246/2026 · PDF ufficiale",
+          "format": "pdf",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2027-01-01"
+        }
+      ],
+      "summary": "Approvazione dello studio di assetto idrogeologico in variante al PAI, parte idraulica, per l'ambito urbano e periurbano di Orosei.",
+      "focus": [
+        "Consultare integralmente l'atto e gli elaborati richiamati",
+        "Verificare gli effetti territoriali e gli eventuali atti successivi"
+      ],
+      "kind": "Variante PAI",
+      "status": "In vigore · pubblicata BURAS il 17 dicembre 2026",
+      "source_kind": "Autorità di bacino",
+      "note": "Scheda basata sulle pagine istituzionali e sul collegamento al documento ufficiale; la verifica è limitata al perimetro dichiarato.",
+      "checked": "2027-01-01",
+      "relations": [
+        {
+          "type": "Quadro PAI/PGRA regionale",
+          "id": "dist-sard"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "text": "Scheda creata dopo verifica della fonte istituzionale e del documento diretto; restano da riesaminare integralmente elaborati e successive modifiche."
+        }
+      ],
+      "document_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_11_det.246_prot.15128_orosei.pdf",
+      "document_label": "Det. SG Sardegna 246/2026 · PDF ufficiale",
+      "document_note": "Documento diretto istituzionale collegato alla scheda; elaborati tecnici non riesaminati integralmente.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+          "note": "Componente idraulica esplicita."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2027-01-01",
+        "scope": "Identità, oggetto, approvazione, stato e pubblicazione BURAS; non studio integrale",
+        "outcome": "partial",
+        "legal_state": "in_force",
+        "source_urls": [
+          "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+          "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/"
+        ],
+        "claims": [
+          {
+            "aspect": "approval",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+            "locator": "titolo e oggetto",
+            "finding": "La determinazione n. 246 approva lo studio di assetto idrogeologico in variante al PAI per la parte idraulica di Orosei."
+          },
+          {
+            "aspect": "effectiveness",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+            "locator": "stato e pubblicazione BURAS",
+            "finding": "La pagina indica stato In vigore e pubblicazione BURAS il 17 dicembre 2026."
+          },
+          {
+            "aspect": "topics",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+            "locator": "oggetto",
+            "finding": "La materia sostanziale è la componente idraulica del PAI."
+          }
+        ],
+        "limitations": [
+          "Non letti integralmente tutti gli elaborati tecnici e non verificata l'assenza di atti successivi."
+        ],
+        "pending": [
+          "Acquisire elaborati e verificare aggiornamenti successivi."
+        ],
+        "record_version": "a8ebb151d8826e9e8074b278a755427eae8a5d0ac4242de0e5b3974dd51852ba"
+      }
+    },
+    {
+      "id": "sar-pai-usellus-239-2026",
+      "ref": "Det. SG Sardegna 239/2026",
+      "title": "Variante PAI · Usellus",
+      "level": "Regionale",
+      "regions": [
+        "Sardegna"
+      ],
+      "topics": [
+        "PAI - Pericolosità e rischio idraulico"
+      ],
+      "date": "2026-12-03",
+      "url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+      "documents": [
+        {
+          "url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_03_det.239_prot.14878_usellus.pdf",
+          "label": "Det. SG Sardegna 239/2026 · PDF ufficiale",
+          "format": "pdf",
+          "group": "PAI",
+          "link_status": "checked",
+          "link_checked": "2027-01-01"
+        }
+      ],
+      "summary": "Approvazione della modifica delle perimetrazioni e classificazioni PAI conseguente allo studio comunale di assetto idrogeologico per l'intero territorio di Usellus.",
+      "focus": [
+        "Consultare integralmente l'atto e gli elaborati richiamati",
+        "Verificare gli effetti territoriali e gli eventuali atti successivi"
+      ],
+      "kind": "Variante PAI",
+      "status": "In vigore · pubblicata BURAS il 17 dicembre 2026",
+      "source_kind": "Autorità di bacino",
+      "note": "Scheda basata sulle pagine istituzionali e sul collegamento al documento ufficiale; la verifica è limitata al perimetro dichiarato.",
+      "checked": "2027-01-01",
+      "relations": [
+        {
+          "type": "Quadro PAI/PGRA regionale",
+          "id": "dist-sard"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "text": "Scheda creata dopo verifica della fonte istituzionale e del documento diretto; restano da riesaminare integralmente elaborati e successive modifiche."
+        }
+      ],
+      "document_url": "https://autoritadibacino.regione.sardegna.it/wp-content/uploads/2026/12/avp_2026_12_03_det.239_prot.14878_usellus.pdf",
+      "document_label": "Det. SG Sardegna 239/2026 · PDF ufficiale",
+      "document_note": "Documento diretto istituzionale collegato alla scheda; elaborati tecnici non riesaminati integralmente.",
+      "topic_evidence": [
+        {
+          "category": "pai-idraulico",
+          "source": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+          "note": "La fonte ufficiale descrive una variante PAI territoriale; la componente idraulica è mantenuta in attesa di lettura degli elaborati."
+        }
+      ],
+      "documentary_review": {
+        "checked_at": "2027-01-01",
+        "scope": "Identità, oggetto, approvazione, stato e pubblicazione BURAS; non tavole integrali",
+        "outcome": "partial",
+        "legal_state": "in_force",
+        "source_urls": [
+          "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+          "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/"
+        ],
+        "claims": [
+          {
+            "aspect": "approval",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+            "locator": "titolo e oggetto",
+            "finding": "La determinazione n. 239 approva la modifica delle perimetrazioni e classificazioni PAI conseguente allo studio comunale di Usellus."
+          },
+          {
+            "aspect": "effectiveness",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+            "locator": "stato e pubblicazione BURAS",
+            "finding": "La pagina indica stato In vigore e pubblicazione BURAS il 17 dicembre 2026."
+          },
+          {
+            "aspect": "topics",
+            "source_url": "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+            "locator": "oggetto",
+            "finding": "L'oggetto riguarda perimetrazioni e classificazioni PAI; la ripartizione delle componenti resta da confermare negli elaborati."
+          }
+        ],
+        "limitations": [
+          "Non letti integralmente tutti gli elaborati tecnici e non verificata l'assenza di atti successivi."
+        ],
+        "pending": [
+          "Acquisire studio e tavole, confermare la ripartizione delle componenti e verificare aggiornamenti successivi."
+        ],
+        "record_version": "0bce8e96394a1f6537bdfcf64194652c6783ef80f64fbfcb5c40b0363e7f0fc9"
+      }
     }
   ],
   "regions": [
@@ -17870,30 +18246,30 @@
         "finished_at": "2026-12-09T10:09:46+01:00",
         "outcome": "parziale",
         "publication": {
-        "outcome": "pubblicato",
+          "outcome": "pubblicato",
           "last_valid_result": "published_github_pages",
           "publication_history": [
             {
               "outcome": "in_attesa",
               "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
             }
-        ],
-        "commit_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-        "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-        "verified_at": "2026-12-09T10:15:49+01:00",
-        "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
-        "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48268618694",
-        "verification": {
-          "outcome": "success",
-          "deployed_head_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
-          "data": {
-            "updatedAt": "2026-12-09",
-            "records": 140,
-            "run_id": "local-territorial-20261209-100308",
-            "outcome": "parziale"
-          },
-          "site_loading": "Edizione 09/12/2026 caricata con 140 schede (52 atti e riferimenti tecnici, 88 piani, raccolte e procedure) e 14 argomenti canonici ordinati A–Z. Le quattro nuove schede sono visibili. Il data.json pubblico coincide byte per byte con il blob del commit atteso e il deployment Pages 48268618694 è riuscito. Il commit concorrente di supervisione 5a04cc0 non ha modificato data.json."
-        }
+          ],
+          "commit_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+          "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+          "verified_at": "2026-12-09T10:15:49+01:00",
+          "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
+          "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/48268618694",
+          "verification": {
+            "outcome": "success",
+            "deployed_head_sha": "c26f6c4101cf0c3ebca126e7d3a47250d148d6de",
+            "data": {
+              "updatedAt": "2026-12-09",
+              "records": 140,
+              "run_id": "local-territorial-20261209-100308",
+              "outcome": "parziale"
+            },
+            "site_loading": "Edizione 09/12/2026 caricata con 140 schede (52 atti e riferimenti tecnici, 88 piani, raccolte e procedure) e 14 argomenti canonici ordinati A–Z. Le quattro nuove schede sono visibili. Il data.json pubblico coincide byte per byte con il blob del commit atteso e il deployment Pages 48268618694 è riuscito. Il commit concorrente di supervisione 5a04cc0 non ha modificato data.json."
+          }
         }
       }
     },
@@ -22093,6 +22469,92 @@
         "Alcune fonti sono state identificate nei risultati di ricerca senza acquisizione integrale del testo.",
         "Censimento degli atti provinciali e comunali non esaustivo."
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "type": "Controllo territoriale fonti istituzionali",
+      "summary": "Verifica mirata di Sardegna, Sicilia e AUBAC; individuati nuovi atti PAI pubblicati o adottati. Non è una ricognizione esaustiva.",
+      "checked": [
+        "Autorità di bacino Sardegna: determine 239, 240, 246 e pagina determine",
+        "Autorità di bacino Sicilia: D.S.G. 1423/2026 e raccolta PAI 2026",
+        "AUBAC: raccolta decreti 2026 e notizia D.S. 212/2026"
+      ],
+      "read_urls": [
+        "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+        "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+        "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+        "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti"
+      ],
+      "errors": [
+        "Non verificati in questa esecuzione tutti i distretti, le fonti provinciali/comunali, i gestori e i documenti tecnici; i PDF e gli elaborati delle nuove schede non sono stati letti integralmente.",
+        "La verifica di atti successivi e dell'efficacia completa è parziale per il D.S.G. 1423/2026, progetto adottato."
+      ],
+      "limits": [
+        "Il risultato certifica esclusivamente gli URL e gli atti elencati; non deduce assenza di ulteriori novità."
+      ],
+      "execution": {
+        "id": "local-territorial-20270101-100602",
+        "id_origin": "Identificativo locale generato per questa esecuzione; identificativo del servizio non disponibile.",
+        "started_at": "2027-01-01T10:06:02+01:00",
+        "finished_at": "2027-01-01T10:06:02+01:00",
+        "outcome": "parziale",
+        "publication": {
+          "outcome": "in_attesa",
+          "last_valid_result": "published_github_pages",
+          "publication_history": [
+            {
+              "outcome": "in_attesa",
+              "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "type": "Controllo territoriale fonti istituzionali",
+      "summary": "Verifica mirata di Sardegna, Sicilia e AUBAC; individuati nuovi atti PAI pubblicati o adottati. Non è una ricognizione esaustiva.",
+      "checked": [
+        "Autorità di bacino Sardegna: determine 239, 240, 246 e pagina determine",
+        "Autorità di bacino Sicilia: D.S.G. 1423/2026 e raccolta PAI 2026",
+        "AUBAC: raccolta decreti 2026 e notizia D.S. 212/2026"
+      ],
+      "read_urls": [
+        "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-239-prot-n-14878-del-03-12-2026/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-240-prot-n-14991-del-09-12-2026/",
+        "https://autoritadibacino.regione.sardegna.it/ap/determinazione-n-246-prot-n-15128-del-11-12-2026/",
+        "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?cookiesession8341=1A237E2A129DA14BFCF7B0CE72C5D74A&f%5B0%5D=category%3A34&f%5B1%5D=category%3A63",
+        "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+        "https://www.aubac.it/news/notizie/rischio-idraulico-aggiornate-le-fasce-fluviali-di-paglia-chiani-e-affluenti"
+      ],
+      "errors": [
+        "Non verificati in questa esecuzione tutti i distretti, le fonti provinciali/comunali, i gestori e i documenti tecnici; i PDF e gli elaborati delle nuove schede non sono stati letti integralmente.",
+        "La verifica di atti successivi e dell'efficacia completa è parziale per il D.S.G. 1423/2026, progetto adottato."
+      ],
+      "limits": [
+        "Il risultato certifica esclusivamente gli URL e gli atti elencati; non deduce assenza di ulteriori novità."
+      ],
+      "execution": {
+        "id": "local-territorial-20270101-100620",
+        "id_origin": "Identificativo locale generato per questa esecuzione; identificativo del servizio non disponibile.",
+        "started_at": "2027-01-01T10:06:20+01:00",
+        "finished_at": "2027-01-01T10:06:20+01:00",
+        "outcome": "parziale",
+        "publication": {
+          "outcome": "in_attesa",
+          "last_valid_result": "published_github_pages",
+          "publication_history": [
+            {
+              "outcome": "in_attesa",
+              "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
+            }
+          ]
+        }
+      }
     }
   ],
   "news": [

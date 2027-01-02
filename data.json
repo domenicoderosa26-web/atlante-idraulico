@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "scope": "Catalogo selettivo con controllo mirato dei CAM e della disciplina delle acque di prima pioggia per tutte le regioni. La verifica locale e autorizzativa resta necessaria.",
   "automation": {
     "enabled": true,
@@ -22526,6 +22526,47 @@
             },
             "site_loading": "Edizione 01/01/2027 caricata con 144 schede e 14 argomenti canonici ordinati A–Z; il run territoriale del 1 gennaio 2027 è presente nel data.json pubblico, che coincide byte per byte con il commit atteso."
           }
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "type": "Controllo territoriale fonti istituzionali",
+      "summary": "Ricontrollo mirato di Sardegna, Sicilia e AUBAC. Sono stati riesaminati gli elenchi ufficiali e lo stato degli atti già censiti; la nuova Determinazione Sardegna 273/2026 resta candidata non pubblicata perché in attesa di BURAS.",
+      "checked": [
+        "Autorità di bacino Sardegna: pagina determine e Norme di Attuazione PAI",
+        "Regione Siciliana: elenco decreti e autorizzazioni pubblicate al 31 dicembre 2026",
+        "AUBAC: raccolta decreti di pianificazione 2026"
+      ],
+      "read_urls": [
+        "https://autoritadibacino.regione.sardegna.it/atti-e-documenti/determine/",
+        "https://autoritadibacino.regione.sardegna.it/pianificazione/piano-stralcio-di-bacino-per-lassetto-idrogeologico-pai/norme-pai/",
+        "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?f%5B0%5D=group%3A3&f%5B1%5D=group%3A58",
+        "https://aubac.it/decreti-segretariali-di-pianificazione-2026",
+        "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive?end_date=&f%5B0%5D=category%3A34&f%5B1%5D=group%3A58"
+      ],
+      "errors": [
+        "La Determinazione Sardegna 273/2026 risulta in attesa di pubblicazione BURAS: non ne certifico efficacia né la pubblico come nuova scheda.",
+        "Non verificati in questa esecuzione tutti i distretti, le fonti provinciali/comunali, i gestori e gli elaborati tecnici."
+      ],
+      "limits": [
+        "Il controllo vale esclusivamente per gli URL letti; non prova l’assenza di altri atti."
+      ],
+      "execution": {
+        "id": "local-territorial-20270102-100426",
+        "id_origin": "Identificativo locale generato per questa esecuzione; identificativo del servizio non disponibile.",
+        "started_at": "2027-01-02T10:04:26+01:00",
+        "finished_at": "2027-01-02T10:04:26+01:00",
+        "outcome": "parziale",
+        "publication": {
+          "outcome": "in_attesa",
+          "last_valid_result": "published_github_pages",
+          "publication_history": [
+            {
+              "outcome": "in_attesa",
+              "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
+            }
+          ]
         }
       }
     }

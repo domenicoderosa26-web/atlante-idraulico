@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02T09:05:31Z",
+  "checked_at": "2027-01-02T09:07:03Z",
   "national": {
     "state": "in_attesa",
     "last_completed_at": "2027-01-01T16:00:13+01:00",
@@ -93,14 +93,30 @@
       "Non verificati in questa esecuzione tutti i distretti, le fonti provinciali/comunali, i gestori e gli elaborati tecnici."
     ],
     "publication": {
-      "outcome": "in_attesa",
+      "outcome": "pubblicato",
       "last_valid_result": "published_github_pages",
       "publication_history": [
         {
           "outcome": "in_attesa",
           "note": "La ricevuta sarà aggiornata soltanto dopo validazione, commit, deployment Pages e riscontro del data.json pubblico."
         }
-      ]
+      ],
+      "commit_sha": "d4b7a88764e3d923ce8e12df853e5332be814685",
+      "commit_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/commit/d4b7a88764e3d923ce8e12df853e5332be814685",
+      "verified_at": "2027-01-02T10:06:10+01:00",
+      "site_url": "https://domenicoderosa26-web.github.io/atlante-idraulico/",
+      "deployment_url": "https://github.com/domenicoderosa26-web/atlante-idraulico/actions/runs/53276023903",
+      "verification": {
+        "outcome": "success",
+        "deployed_head_sha": "d4b7a88764e3d923ce8e12df853e5332be814685",
+        "data": {
+          "updatedAt": "2027-01-02",
+          "records": 144,
+          "run_id": "local-territorial-20270102-100426",
+          "outcome": "parziale"
+        },
+        "site_loading": "Edizione 02/01/2027 caricata con 144 schede e 14 argomenti canonici ordinati A–Z; il run territoriale è presente nel data.json pubblico e coincide byte per byte con il commit atteso."
+      }
     },
     "external_execution_verified": false,
     "legacy_completion_marker": "2026-09-25",
@@ -670,5 +686,5 @@
     }
   ],
   "has_errors": false,
-  "repository_sha": "d4b7a88764e3d923ce8e12df853e5332be814685"
+  "repository_sha": "9b1e7e33664d8375aef3bf48f862b7503b68e4b3"
 }
